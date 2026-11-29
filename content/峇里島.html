@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>峇里島</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Tourism</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li><a href="About.html">About</a></li>
+<li><a href="紐約_祕魯.html">紐約_祕魯</a></li>
+<li><a href="埃及.html">埃及</a></li>
+<li><a href="峇里島.html">峇里島</a></li>
+<li><a href="斯里蘭卡.html">斯里蘭卡</a></li>
+<li><a href="福岡.html">福岡</a></li>
+<li><a href="京都.html">京都</a></li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>峇里島</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="埃及.html">Previous: 埃及</a></div>
+<div class="next"><a href="斯里蘭卡.html">Next: 斯里蘭卡</a> &gt;&gt;</div>
+</nav>
+
+<h4><strong>峇里島十日旅行遊記</strong></h4>
+<p>台灣桃園出發｜印尼峇里島 10 天 9 夜</p>
+<p>峇里島給人的印象，通常是碧藍海水、白色沙灘、棕櫚樹、私人泳池別墅，以及悠閒的熱帶生活。</p>
+<p>深入島上的不同地區：</p>
+<ul>
+<li>南部：沙灘、海崖、海神廟與度假村。</li>
+<li>中部：烏布的藝術、森林、傳統村落與梯田。</li>
+<li>東部：古老宮殿、皇家水上花園與火山景觀。</li>
+<li>北部：瀑布、湖泊、山區與傳統村落。</li>
+<li>外島：佩尼達島的壯觀海岸線。</li>
+</ul>
+<h4><strong>一、峇里島：十天慢遊</strong></h4>
+<p>峇里島位於印尼群島中，屬於小巽他群島的一部分，面積約 5,780 平方公里。它是印尼最具國際知名度的旅遊島嶼之一。</p>
+<p>印尼大多數人口信奉伊斯蘭教，但峇里島則以峇里印度教（Balinese Hinduism）為主要宗教，形成非常獨特的文化環境。</p>
+<h4><strong>1. 峇里島的印度教文化</strong></h4>
+<p>峇里島的宗教文化與印度本土印度教有共同的歷史根源，但經過長期發展，形成具有地方特色的峇里印度教。</p>
+<p>主要信仰包含：</p>
+<ul>
+<li>Brahma：創造之神。</li>
+<li>Vishnu：維護之神。</li>
+<li>Shiva：轉化與毀滅之神。</li>
+</ul>
+<p>島上幾乎每個村落都有寺廟，每個家庭也有自己的家庭神龕。</p>
+<p>最特別的是每天早上及下午，許多居民會在家門口、商店、寺廟及道路旁放置小型祭品，稱為 Canang Sari。</p>
+<p>這些祭品通常以棕櫚葉編成小籃子，放入花朵、米粒、香及其他供品，象徵感謝、敬意與祈福。</p>
+<h4><strong>2. 三和諧哲學 Tri Hita Karana</strong></h4>
+<p>峇里島文化有一個很值得了解的觀念，叫作 Tri Hita Karana，意思是幸福與和諧來自三種關係：</p>
+<ol>
+<li>人與神明之間的和諧。</li>
+<li>人與人之間的和諧。</li>
+<li>人與自然之間的和諧。</li>
+</ol>
+<p>這個觀念反映在峇里島的農業、水利、村落與宗教制度之中。</p>
+<p>例如峇里島著名的 Subak 灌溉系統，不只是農田水道，而是將農業、水資源管理、寺廟儀式及村落合作結合在一起。</p>
+<p>2012 年，峇里島的文化景觀及 Subak 系統被列入 UNESCO 世界文化遺產。</p>
+<h4><strong>3. 峇里島十天的地理安排</strong></h4>
+<p><strong>十天九夜住宿配置</strong></p>
+<p><strong>南部努沙杜瓦 Nusa Dua</strong></p>
+<p>3 晚</p>
+<p>海灘、度假村、海神廟、烏魯瓦圖</p>
+<p><strong>中部烏布 Ubud</strong></p>
+<p>3 晚</p>
+<p>藝術、梯田、森林、寺廟與傳統文化</p>
+<p><strong>東部阿梅德 Amed</strong></p>
+<p>1 晚</p>
+<p>火山景觀、海岸、浮潛與漁村</p>
+<p><strong>南部沙努爾 Sanur</strong></p>
+<p>2 晚</p>
+<p>佩尼達島出海、海岸散步、返程休息</p>
+<h4><strong>二、機票、住宿與旅行方式</strong></h4>
+<h4><strong>1. 台灣到峇里島的機票安排</strong></h4>
+<p>從桃園國際機場出發，目的地是峇里島伍拉·賴國際機場（Ngurah Rai International Airport，DPS）。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>安排</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>出發機場</td>
+<td>桃園 TPE</td>
+</tr>
+<tr>
+<td>抵達機場</td>
+<td>峇里島 DPS</td>
+</tr>
+<tr>
+<td>航程</td>
+<td>直飛約 5.5 小時</td>
+</tr>
+<tr>
+<td>航班選擇</td>
+<td>直飛商務艙</td>
+</tr>
+<tr>
+<td>行李</td>
+<td>每人一件託運行李</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>如果兩人想把旅行品質提高，我會優先選擇直飛商務艙，而不是為了便宜機票增加轉機時間。</p>
+<h4><strong>2. 九晚飯店安排</strong></h4>
+<p>峇里島不同區域的景觀和生活型態差異很大，尤其南部海灘、烏布叢林與東部火山海岸，住宿體驗完全不同。</p>
+<p><strong>Nusa Dua：The Apurva Kempinski Bali</strong></p>
+<p>3 晚</p>
+<p><strong>烏布：Four Seasons Resort Bali at Sayan</strong></p>
+<p>3 晚</p>
+<p><strong>阿梅德：Mathis Lodge, Amed</strong></p>
+<p>1 晚</p>
+<p><strong>沙努爾：Andaz Bali, by Hyatt</strong></p>
+<p>2 晚</p>
+<h4><strong>3. 交通</strong></h4>
+<ul>
+<li>私人包車：主要觀光日使用。</li>
+<li>飯店接送：機場及住宿間移動。</li>
+<li>正規叫車服務：短程移動。</li>
+<li>快艇：前往佩尼達島。</li>
+<li>當地導遊：文化景點與寺廟參觀。</li>
+</ul>
+<h4><strong>三、峇里島十天九夜完整遊記</strong></h4>
+<h4><strong>第一天：桃園出發，抵達峇里島，入住努沙杜瓦</strong></h4>
+<h4><strong>抵達後的第一件事</strong></h4>
+<p>入境後，請飯店安排私人接機，直接前往南部的努沙杜瓦（Nusa Dua）。</p>
+<p>努沙杜瓦位於峇里島南部半島，是峇里島較成熟的高級度假區之一。</p>
+<p>這裡有大型五星級度假飯店、私人沙灘、餐廳及高爾夫球場，環境相對整潔安靜。</p>
+<p>入住 <strong>The Apurva Kempinski Bali</strong>，先把行李放進房間，再到泳池旁休息。</p>
+<p>下午沒有安排景點。</p>
+<p>在海邊散步，觀察當地人的生活。</p>
+<p>海灘上有人游泳，有人進行水上活動，也有許多外國旅客在躺椅上看書、喝飲料。</p>
+<h4><strong>第一頓峇里島晚餐</strong></h4>
+<p>晚上選擇飯店附近的峇里島餐廳。</p>
+<p>點了幾道傳統料理：</p>
+<ul>
+<li><strong>Nasi Campur</strong>：混合式飯，包含米飯、肉類、蔬菜、蛋及不同配菜。</li>
+<li><strong>Sate Lilit</strong>：將魚肉或其他肉類混合香料後，包覆在香茅或竹籤上燒烤。</li>
+<li><strong>Ayam Betutu</strong>：以香料醃製，再長時間燉煮或烘烤的雞肉。</li>
+<li><strong>Sambal Matah</strong>：以生紅蔥頭、辣椒、香茅、萊姆及椰子油調製的特色辣醬。</li>
+</ul>
+<p>這裡的香料味非常明顯，尤其香茅、薑黃、南薑及辣椒，構成峇里料理最鮮明的風味。</p>
+<h4><strong>第二天：海神廟 Tanah Lot、傳統村落與海岸夕陽</strong></h4>
+<p>參觀峇里島文化景點的第一天。</p>
+<p>早餐後，請司機前往西南海岸的海神廟。</p>
+<h4><strong>第一站：海神廟 Tanah Lot</strong></h4>
+<p>海神廟是峇里島最具代表性的海上寺廟之一。</p>
+<p>寺廟建在海岸外的岩石上，漲潮時岩石周圍會被海水包圍，看起來就像漂浮在海面上。</p>
+<p>這座寺廟與峇里島的海洋信仰有關。</p>
+<p>傳統上，峇里島的海神廟系統象徵對海洋、自然力量及神明的敬意。</p>
+<p>海神廟的歷史常與十五世紀印度教僧侶 Dang Hyang Nirartha 的傳說聯繫在一起。</p>
+<p>當海浪打在岩石上，白色浪花不斷飛濺，遠處的寺廟在陽光下顯得非常莊嚴。</p>
+<h4><strong>第二站：塔曼阿雲寺 Pura Taman Ayun</strong></h4>
+<p>這座寺廟是孟威王國歷史的重要遺跡，建於十七世紀。</p>
+<p>它以水池環繞的庭園、多層屋頂的 Meru 神塔及傳統峇里建築聞名。</p>
+<p>寺廟的名稱有美麗花園的意涵。</p>
+<p>沿著庭園慢慢走，看到寺廟裡不同層次的建築與雕刻。</p>
+<p>這裡也與峇里島的水利及宗教文化密切相關，並且是 UNESCO 峇里文化景觀的一部分。</p>
+<h4><strong>午餐：烤乳豬 Babi Guling</strong></h4>
+<p>中午安排品嚐峇里島非常著名的 Babi Guling。</p>
+<p>這是整隻乳豬以香料醃製後烤製的傳統料理，外皮酥脆，肉質帶有濃厚的香料味。</p>
+<p>搭配白飯、蔬菜、辣醬及豬肉配菜。</p>
+<p>下午回到飯店休息，晚上在海邊餐廳享用海鮮料理。</p>
+<p><strong>當日採買：</strong></p>
+<ul>
+<li>峇里島手工木雕。</li>
+<li>傳統巴迪克布料（Batik）。</li>
+<li>香料與特色調味料。</li>
+<li>當地咖啡豆。</li>
+</ul>
+<h4><strong>第三天：烏魯瓦圖海崖神廟、傳統 Kecak 火舞與金巴蘭海鮮晚餐</strong></h4>
+<p>前往峇里島最壯觀的海岸景點之一。</p>
+<h4><strong>第一站：烏魯瓦圖神廟 Pura Luhur Uluwatu</strong></h4>
+<p>烏魯瓦圖神廟位於峇里島南端的高聳海崖上，俯瞰印度洋。</p>
+<p>它是峇里島重要的海岸神廟之一，傳統上被視為守護島嶼方向的重要宗教場所。</p>
+<p>沿著石造步道行走，從高處可以看到海浪不斷撞擊懸崖。</p>
+<p>尤其站在懸崖邊緣往下看，海水呈現深藍色與碧綠色交錯，遠方完全沒有遮蔽物。</p>
+<p>這座神廟也與印度教僧侶 Dang Hyang Nirartha 的宗教傳說有關。</p>
+<p>參觀時要注意猴子。這裡的長尾獼猴會搶奪眼鏡、帽子、手機及食物，建議把所有容易掉落的物品收好。</p>
+<h4><strong>第二站：Kecak 火舞表演</strong></h4>
+<p>下午預約了 Kecak 舞蹈表演。</p>
+<p>這是峇里島最著名的傳統表演之一。</p>
+<p>表演者圍成圓圈，透過反覆呼喊「cak-cak-cak」形成節奏，沒有傳統樂器伴奏的方式非常特別。</p>
+<p>舞蹈故事通常取材自印度史詩《羅摩衍那》。</p>
+<p>故事主角羅摩與妻子悉多的遭遇，經由舞蹈、火焰及肢體動作呈現。</p>
+<p>這場表演最精彩的地方，是夕陽逐漸沉入印度洋時，表演場地的燈光與火焰開始出現。</p>
+<p>這是整趟峇里島旅程最值得安排的文化活動之一。</p>
+<h4><strong>第三站：金巴蘭 Jimbaran 海鮮晚餐</strong></h4>
+<p>晚上前往金巴蘭海灘。</p>
+<p>這裡以海鮮餐廳聞名，很多餐廳會直接在沙灘上擺設餐桌。</p>
+<p>選擇海景座位，點了：</p>
+<ul>
+<li>烤龍蝦。</li>
+<li>烤大蝦。</li>
+<li>烤魚。</li>
+<li>花枝。</li>
+<li>蛤蜊。</li>
+<li>椰子汁及當地水果。</li>
+</ul>
+<p>海鮮以炭火燒烤，搭配峇里島特色辣醬。</p>
+<p>晚餐時，海灘上逐漸亮起燈光，遠處飛機起降的燈光也可以看到。</p>
+<h4><strong>第四天：前往烏布，進入峇里島的藝術與文化中心</strong></h4>
+<p>離開南部，前往峇里島中部的烏布（Ubud）。</p>
+<p>車程約 1.5 小時。</p>
+<p>烏布是峇里島重要的文化、藝術與旅遊中心。</p>
+<p>這裡不像南部海岸以沙灘為主，而是充滿熱帶森林、河谷、稻田、藝術工作室與傳統村落。</p>
+<p>選擇入住 <strong>Four Seasons Resort Bali at Sayan</strong>。</p>
+<p>房間外面就是綠色森林，早上可以聽到鳥叫聲，晚上則能聽見昆蟲鳴叫。</p>
+<h4><strong>第一站：烏布皇宮 Ubud Palace</strong></h4>
+<p>烏布皇宮是峇里島傳統王室建築的重要代表。</p>
+<p>烏布地區過去有地方王族統治，宮殿保留許多傳統建築元素，包括雕刻石門、庭院、神龕及裝飾華麗的建築。</p>
+<p>它反映峇里島傳統政治、宗教與藝術之間密切的關係。</p>
+<h4><strong>第二站：烏布藝術市場</strong></h4>
+<p>這裡是購買峇里島手工藝品的重要場所。</p>
+<p>特色手工藝：</p>
+<ul>
+<li>藤編包。</li>
+<li>手工木雕。</li>
+<li>傳統布料。</li>
+<li>蠟染服飾。</li>
+<li>手工銀飾。</li>
+<li>裝飾畫。</li>
+<li>手工編織品。</li>
+</ul>
+<p>雕刻內容常見印度教神話人物、神獸、花草及幾何圖案。</p>
+<h4><strong>第三站：坎普漢山脊步道 Campuhan Ridge Walk</strong></h4>
+<p>這是一條非常適合散步的自然步道。</p>
+<p>兩旁是綠色山谷、草地與熱帶植被。</p>
+<h4><strong>晚餐：峇里島高級料理</strong></h4>
+<p>品嚐：</p>
+<ul>
+<li>香料烤鴨。</li>
+<li>峇里島香料雞。</li>
+<li>烤蔬菜。</li>
+<li>椰奶甜點。</li>
+<li>當地水果。</li>
+</ul>
+<h4><strong>第五天：德格拉朗梯田、聖泉寺與峇里島傳統農業文明</strong></h4>
+<h4><strong>第一站：德格拉朗梯田 Tegalalang Rice Terrace</strong></h4>
+<p>這裡是峇里島最著名的梯田景觀之一。</p>
+<p>梯田沿著山坡層層向下延伸，整片土地呈現不同深淺的綠色。</p>
+<p>沿著田埂步道慢慢走，看到當地農民正在整理稻田及灌溉水道。</p>
+<p>這時候才真正了解峇里島為什麼能夠發展出如此特殊的農業文化。</p>
+<p>峇里島不是單純依靠降雨種植水稻，而是透過一套非常成熟的水利合作制度來分配水源。</p>
+<p>這個制度稱為 <strong>Subak</strong>。</p>
+<p>它至少可以追溯至九世紀，農民透過村落與水利組織共同管理灌溉渠道，並由水神廟及宗教儀式維持水資源分配的秩序。</p>
+<p>UNESCO 將相關文化景觀列為世界遺產，範圍包括五個稻田景觀及其水神廟。</p>
+<h4><strong>第二站：聖泉寺 Tirta Empul</strong></h4>
+<p>聖泉寺是峇里島非常重要的印度教寺廟。</p>
+<p>這裡以天然泉水聞名，當地人相信泉水具有神聖的淨化意義。</p>
+<p>寺廟內有多座石雕出水口，泉水流入長形水池。</p>
+<p>許多當地居民會進行 Melukat 淨化儀式。</p>
+<h4><strong>第三站：貢農卡威 Gunung Kawi</strong></h4>
+<p>這是一處非常特別的古代石刻遺址。</p>
+<p>山谷中有大型岩壁雕刻而成的神龕式建築，與周圍的河流、森林及稻田融合。</p>
+<p>這些遺跡通常被認為與十一世紀峇里王室有關。</p>
+<p>從入口走下石階，需要經過一段稻田及小溪。</p>
+<p>走在這裡，感覺自己真的進入了另一個時代。</p>
+<h4><strong>午餐：峇里島傳統烤鴨 Bebek Betutu</strong></h4>
+<p>今天午餐特別選擇 Bebek Betutu。</p>
+<p>這道料理以鴨肉搭配大量香料，經過長時間燉煮或烘烤，使肉質軟嫩並充分吸收香料味。</p>
+<p>搭配米飯、蔬菜及辣醬，非常具有地方特色。</p>
+<h4><strong>下午：烹飪課程</strong></h4>
+<p>介紹香料：</p>
+<ul>
+<li>薑黃。</li>
+<li>南薑。</li>
+<li>香茅。</li>
+<li>紅蔥頭。</li>
+<li>大蒜。</li>
+<li>辣椒。</li>
+<li>石栗。</li>
+<li>檸檬葉。</li>
+</ul>
+<p>接著一起製作峇里島香料醬 Base Genep。</p>
+<p>這種香料基底可以用來料理雞肉、魚肉、豬肉及蔬菜。</p>
+<p>最後完成一桌峇里島料理，這比單純在餐廳吃飯更有趣。</p>
+<h4><strong>第六天：巴杜爾火山日出、巴杜爾湖與咖啡園</strong></h4>
+<h4><strong>第一站：巴杜爾火山 Mount Batur</strong></h4>
+<p>巴杜爾火山位於峇里島中北部的金塔馬尼地區。</p>
+<p>它是活火山，周圍有大型火山口地形及巴杜爾湖。</p>
+<p>凌晨約四點半起床，搭車前往觀景區。</p>
+<p>天色還沒有完全亮，遠方的山脈只有黑色輪廓。</p>
+<p>過了一會兒，東方逐漸出現橘紅色的光線。</p>
+<p>當太陽從山脈後方升起時，整個火山湖及周圍山谷慢慢顯現。</p>
+<p>這個景象非常壯觀。</p>
+<p>當看到火山地形、湖泊、森林及遠處的農田，才真正理解峇里島的土地為什麼如此肥沃。</p>
+<p>火山活動帶來的礦物質與地形，對島上的農業有重要影響。</p>
+<h4><strong>第二站：巴杜爾湖 Lake Batur</strong></h4>
+<p>巴杜爾湖位於火山口內，是峇里島重要的淡水湖泊。</p>
+<p>湖面周圍有山區村落及農田。</p>
+<p>這裡也是當地居民生活與農業的重要水源之一。</p>
+<p>在湖畔停留，拍攝火山倒映在水面上的景色。</p>
+<h4><strong>第三站：金塔馬尼咖啡園</strong></h4>
+<p>峇里島的咖啡也相當有名。</p>
+<p>金塔馬尼地區種植咖啡的環境良好，尤其高地氣候與火山土壤，形成具有地方特色的咖啡風味。</p>
+<p>參觀咖啡園，認識：</p>
+<ul>
+<li>阿拉比卡咖啡。</li>
+<li>羅布斯塔咖啡。</li>
+<li>咖啡果實採收。</li>
+<li>日曬及水洗處理。</li>
+<li>烘焙程度與風味。</li>
+</ul>
+<p>接著品嚐不同種類的咖啡。</p>
+<p>特別喜歡當地的阿拉比卡咖啡，帶有較清爽的酸度及堅果香氣。。</p>
+<h4><strong>下午：返回烏布休息</strong></h4>
+<h4><strong>第七天：東峇里島皇宮、梯田與阿梅德火山海岸</strong></h4>
+<p>離開烏布，前往東峇里島。</p>
+<p>這一區的觀光客比南部及烏布少一些，但歷史文化與自然景觀非常豐富。</p>
+<h4><strong>第一站：蒂爾塔岡加 Tirta Gangga</strong></h4>
+<p>這是一座非常漂亮的皇家水上花園。</p>
+<p>它由峇里島卡朗阿森王室在二十世紀中期興建，名稱具有聖水之意。</p>
+<p>園區內有：</p>
+<ul>
+<li>石雕噴泉。</li>
+<li>魚池。</li>
+<li>水中步道。</li>
+<li>傳統雕塑。</li>
+<li>綠色庭園。</li>
+</ul>
+<p>沿著水池中的石板步道行走，看到許多大型錦鯉在水中游動。</p>
+<p>這裡的設計融合峇里島傳統宗教建築與歐洲園林風格。</p>
+<p>與烏布的森林景觀相比，這裡呈現出完全不同的美感。</p>
+<h4><strong>第二站：倫普揚寺 Pura Lempuyang</strong></h4>
+<p>倫普揚寺以著名的「天堂之門」聞名。</p>
+<p>從寺廟大門望出去，可以看到遠方的阿貢火山。</p>
+<p>這個畫面非常有名，也吸引大量攝影旅客。</p>
+<p>倫普揚寺是峇里島重要的宗教寺廟群之一，具有深厚的宗教歷史。</p>
+<p>參觀時必須穿著紗籠、遵守祭祀規範，並尊重當地信仰。</p>
+<h4><strong>第三站：西德門 Sidemen 山谷</strong></h4>
+<p>這裡沒有南部海岸那種大型度假村的熱鬧，也沒有烏布市中心的商業化程度。</p>
+<p>山谷中有稻田、傳統村落及遠方的阿貢火山。</p>
+<p>在當地餐廳吃午餐，點了烤魚、椰子飯及傳統蔬菜。</p>
+<p>之後參觀當地織布工作室，了解峇里島傳統紡織技術。</p>
+<h4><strong>第四站：抵達阿梅德 Amed</strong></h4>
+<p>下午抵達東部海岸的阿梅德。</p>
+<p>這裡以黑色火山沙灘、漁村及浮潛活動聞名。</p>
+<p>海岸上可以看到傳統的 Jukung 漁船，船身細長，兩側有支架，適合在近海捕魚。</p>
+<p>入住 <strong>Mathis Lodge, Amed</strong>。</p>
+<p>傍晚在海邊散步，遠方可以看到阿貢火山。</p>
+<p>晚上選擇海鮮餐廳，吃烤魚及當地蔬菜。</p>
+<h4><strong>第八天：阿梅德海岸浮潛，前往沙努爾</strong></h4>
+<h4><strong>第一站：阿梅德海岸浮潛</strong></h4>
+<p>阿梅德周邊有多處適合浮潛的地點。</p>
+<p>海底可以看到珊瑚礁、小魚及熱帶海洋生物。</p>
+<p>阿梅德附近還有著名的 USS Liberty 沉船潛水點，但它實際位於鄰近的圖蘭本（Tulamben），不是阿梅德海灘本身。</p>
+<h4><strong>第二站：當地漁村與海鮮午餐</strong></h4>
+<p>這裡的生活節奏比南部慢很多。</p>
+<p>午餐吃烤魚、炒空心菜、白飯及當地水果。</p>
+<p>接著搭車前往沙努爾。</p>
+<p>這段路程相當長，因此我們選擇私人包車，途中安排休息。</p>
+<h4><strong>第三站：沙努爾 Sanur</strong></h4>
+<p>沙努爾位於峇里島東南部，是相對平靜的海岸度假區。</p>
+<p>與庫塔、塞米亞克相比，沙努爾沒有那麼熱鬧，海岸步道很適合早晨散步。</p>
+<p>這裡也是前往努沙佩尼達的主要快艇出發區之一。</p>
+<p>入住 <strong>Andaz Bali, by Hyatt</strong>，傍晚到海岸散步。</p>
+<h4><strong>晚餐：海岸餐廳</strong></h4>
+<p>吃印尼炒飯 Nasi Goreng、炒麵 Mie Goreng、烤蝦與水果甜點。</p>
+<h4><strong>第九天：努沙佩尼達島 Nusa Penida，峇里島最壯觀的海岸景色</strong></h4>
+<p>努沙佩尼達（Nusa Penida）是峇里島東南方的一座島嶼，地形以石灰岩懸崖、海蝕地形、白色沙灘與清澈海水聞名。</p>
+<h4><strong>第一站：Kelingking Beach 精靈沙灘</strong></h4>
+<p>這裡是努沙佩尼達最有代表性的景點。</p>
+<p>從高處俯瞰，懸崖的形狀像一隻恐龍的頭部與背部，因此有 T-Rex Cliff 的稱呼。</p>
+<p>下方是白色沙灘及深藍色海水。</p>
+<h4><strong>第二站：Broken Beach Pasih Uug</strong></h4>
+<p>這是一個由海浪長期侵蝕石灰岩形成的天然海蝕地形。</p>
+<p>岩石中間形成拱門，海水可以穿過岩洞進入內部。</p>
+<p>從高處看，就像一個天然的圓形海灣。</p>
+<p>沿著周圍步道散步，觀察海水及岩石的變化。</p>
+<h4><strong>第三站：Angel's Billabong 天使浴池</strong></h4>
+<p>這是一處天然岩石潮池。</p>
+<p>只在安全觀景區拍照，不下水。</p>
+<h4><strong>第四站：Diamond Beach 鑽石海灘</strong></h4>
+<p>白色沙灘、石灰岩尖峰及碧藍海水構成非常美麗的景觀。</p>
+<h4><strong>午餐：島上海景餐廳</strong></h4>
+<p>下午搭船返回沙努爾。</p>
+<p><strong>心得：</strong></p>
+<p>努沙佩尼達的自然景觀非常突出，但它並不是交通便利、道路平坦的度假島嶼。</p>
+<p>部分道路顛簸，景點之間移動也比地圖顯示的距離花費更多時間。</p>
+<h4><strong>第十天：沙努爾悠閒早餐、最後採買，返回台灣</strong></h4>
+<p>最後一天，決定不再安排長途旅行。</p>
+<p>早上在飯店享用早餐。</p>
+<p>餐點包括：</p>
+<ul>
+<li>印尼炒飯。</li>
+<li>新鮮水果。</li>
+<li>雞蛋料理。</li>
+<li>麵包。</li>
+<li>優格。</li>
+<li>峇里島咖啡。</li>
+</ul>
+<p>吃完早餐後，沿著沙努爾海岸步道散步。</p>
+<p>這裡的海浪比較平緩，早晨有不少居民散步、慢跑及騎腳踏車。</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="埃及.html">Previous: 埃及</a></div>
+<div class="next"><a href="斯里蘭卡.html">Next: 斯里蘭卡</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>

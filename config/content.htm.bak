@@ -7,6 +7,9 @@
 
 
 
+
+
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>recipes: <a href="https://cycu.org/recipes">https://cycu.org/recipes</a> (食譜)</p>
@@ -18,6 +21,8 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <p>易經: <a href="https://cycu.org/change">https://cycu.org/change</a> (易經)</p>
 <h1>紐約_祕魯</h1>
+
+
 <h4><strong>美國紐約、紐澤西＋秘魯 17 日旅行遊記</strong></h4>
 <p>台灣出發｜美東城市文化 × 印加古文明 × 馬丘比丘</p>
 <p>這是一趟把現代文明與古代文明串在一起的長途旅行。</p>
@@ -127,55 +132,55 @@
 </table>
 <p>行程的秘魯段以利馬、聖谷、馬丘比丘及庫斯科為核心。</p>
 <h4><strong>2. 機票安排</strong></h4>
-<table>
+<table style="width: 198px;" height="194">
 <thead>
 <tr>
-<th>航段</th>
-<th>建議安排</th>
-<th></th>
+<th style="width: 73.95px;">航段</th>
+<th style="width: 93.6167px;">建議安排</th>
+<th style="width: 9.5px;"></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>桃園→紐約 JFK</td>
-<td>國際線商務艙</td>
-<td></td>
+<td style="width: 73.95px;">桃園→紐約 JFK</td>
+<td style="width: 93.6167px;">國際線商務艙</td>
+<td style="width: 9.5px;"></td>
 </tr>
 <tr>
-<td>紐約→利馬 LIM</td>
-<td>國際線商務艙</td>
-<td></td>
+<td style="width: 73.95px;">紐約→利馬 LIM</td>
+<td style="width: 93.6167px;">國際線商務艙</td>
+<td style="width: 9.5px;"></td>
 </tr>
 <tr>
-<td>利馬→庫斯科</td>
-<td>秘魯國內線，含行李</td>
-<td></td>
+<td style="width: 73.95px;">利馬→庫斯科</td>
+<td style="width: 93.6167px;">秘魯國內線，含行李</td>
+<td style="width: 9.5px;"></td>
 </tr>
 <tr>
-<td>庫斯科→利馬</td>
-<td>秘魯國內線，含行李</td>
-<td></td>
+<td style="width: 73.95px;">庫斯科→利馬</td>
+<td style="width: 93.6167px;">秘魯國內線，含行李</td>
+<td style="width: 9.5px;"></td>
 </tr>
 <tr>
-<td>利馬→台灣</td>
-<td>經美國轉機</td>
-<td></td>
+<td style="width: 73.95px;">利馬→台灣</td>
+<td style="width: 93.6167px;">經美國轉機</td>
+<td style="width: 9.5px;"></td>
 </tr>
 <tr>
-<td></td>
-<td><br></td>
-<td><br></td>
+<td style="width: 73.95px;"></td>
+<td style="width: 93.6167px;"></td>
+<td style="width: 9.5px;"><br></td>
 </tr>
 </tbody>
 </table>
 <p><strong>3. 住宿安排</strong></p>
 <p>我們選擇的住宿原則是：</p>
 <ul>
-<li>紐約：交通便利、四星級。</li>
+<li>紐約：交通便利。</li>
 <li>利馬：米拉弗洛雷斯區，餐飲與海岸步道。</li>
 <li>聖谷：景觀型精品飯店，享受安地斯山谷風光。</li>
 <li>馬丘比丘：住在熱水鎮。</li>
-<li>庫斯科：古城附近的精品飯店。</li>
+<li>庫斯科：古城附近的飯店。</li>
 </ul>
 <p>紐約住宿: Sofitel New York。</p>
 <h4><strong>二、紐約與紐澤西七日深度旅行</strong></h4>
@@ -229,7 +234,7 @@
 <p>移民必須接受健康檢查、身分確認及相關審查。博物館保存大量移民紀錄，能夠理解美國社會為何具有如此多元的族群背景。</p>
 <p><strong>第三站：華爾街與金融區</strong></p>
 <p>華爾街不只是金融街道，而是美國資本市場的象徵。</p>
-<p>我們參觀：</p>
+<p>參觀：</p>
 <ul>
 <li>紐約證券交易所外觀。</li>
 <li>Federal Hall 聯邦國家紀念館。</li>
@@ -263,14 +268,14 @@
 <p><strong>晚餐特色：</strong></p>
 <p>安排一頓比較精緻的紐約餐廳晚餐，品嚐鴨胸、龍蝦義大利麵及甜點。</p>
 <h4><strong>第五天：帝國大廈、切爾西與百老匯</strong></h4>
-<p>今天的主題是現代紐約建築、城市改造與娛樂產業。</p>
+<p>主題是現代紐約建築、城市改造與娛樂產業。</p>
 <p><strong>上午：帝國大廈 Empire State Building</strong></p>
 <p>帝國大廈於 1931 年完工，曾經是世界最高建築，代表美國 1930 年代摩天大樓競賽與工業建築技術。</p>
 <p>登上觀景台，從高處俯瞰曼哈頓。</p>
 <p><strong>下午：High Line 高架公園</strong></p>
 <p>這是一條由舊鐵路高架線改造而成的城市公園。</p>
 <p>它原本是貨運鐵路，後來因為城市發展而停用。經過社區團體努力，最終改建成公共步道。</p>
-<p>這個案例讓我們看到紐約如何把舊工業設施重新轉化為文化資產。</p>
+<p>這個案例可看到紐約如何把舊工業設施重新轉化為文化資產。</p>
 <p>之後到 Chelsea Market 品嚐：</p>
 <ul>
 <li>Lobster Roll 龍蝦堡。</li>
@@ -282,7 +287,7 @@
 <p>百老匯是美國劇場文化的重要中心，音樂劇產業結合演員、舞台設計、舞蹈、燈光與現場樂團，是紐約最值得體驗的文化活動之一。</p>
 <p>晚餐安排在劇院附近，享受一個完整的紐約夜晚。</p>
 <h4><strong>第六天：布魯克林大橋、DUMBO 與威廉斯堡</strong></h4>
-<p>今天把時間留給布魯克林。</p>
+<p>把時間留給布魯克林。</p>
 <p><strong>第一站：布魯克林大橋 Brooklyn Bridge</strong></p>
 <p>布魯克林大橋於 1883 年通車，是十九世紀工程史的重要代表。</p>
 <p>它連接曼哈頓與布魯克林，採用鋼索懸吊結構，當年是非常重要的工程突破。</p>
@@ -303,7 +308,7 @@
 </ul>
 <p>晚餐安排布魯克林特色餐廳，品嚐美式漢堡、煙燻豬肋排及精釀飲料。</p>
 <h4><strong>第七天：紐澤西州澤西市、霍博肯與自由州立公園</strong></h4>
-<p>今天特別安排紐澤西州的行程。</p>
+<p>特別安排紐澤西州的行程。</p>
 <p>很多人到紐約旅行，幾乎完全忽略紐澤西，但實際上，從紐澤西看曼哈頓的景色，往往比站在曼哈頓更有整體感。</p>
 <p><strong>第一站：Liberty State Park 自由州立公園</strong></p>
 <p>這裡位於紐澤西州澤西市的哈德遜河畔。</p>
@@ -404,7 +409,7 @@
 <li>安地斯山區馬鈴薯料理。</li>
 </ul>
 <p><strong>採買：</strong></p>
-<p>今天開始採購秘魯特色商品：</p>
+<p>秘魯特色商品：</p>
 <table>
 <thead>
 <tr>
@@ -505,7 +510,7 @@
 <p>在古城內走過石板路，看到仍然保留的印加時期水道。</p>
 <p>最讓人驚訝的是，有些街道與水道至今仍持續使用。</p>
 <p><strong>晚上：入住熱水鎮</strong></p>
-<p>我們從奧揚泰坦博搭乘觀光火車前往 Aguas Calientes，也就是馬丘比丘山腳下的熱水鎮。</p>
+<p>從奧揚泰坦博搭乘觀光火車前往 Aguas Calientes，也就是馬丘比丘山腳下的熱水鎮。</p>
 <p>火車沿著烏魯班巴河谷行駛，窗外逐漸出現更加濃密的山林與峽谷。</p>
 <p>這段鐵路本身就是旅行體驗的一部分。</p>
 <p>選擇觀光列車車廂，準備前往 Inkaterra Machu Picchu Pueblo Hotel。</p>
@@ -541,7 +546,6 @@
 <p><strong>馬丘比丘門票與交通提醒</strong></p>
 <p>馬丘比丘必須依照預約的入場時段及指定參觀路線進入，不是購買一張門票就能任意走遍整座遺址。之後攀登 Huayna Picchu，還需要購買相應路線的門票。</p>
 <h4><strong>第十四天：返回庫斯科，探索印加帝國首都</strong></h4>
-<p>終於來到印加帝國的歷史中心。</p>
 <p><strong>庫斯科 Cusco</strong></p>
 <p>庫斯科是印加帝國的首都，海拔約 3,400 公尺。</p>
 <p>在印加文明的世界觀中，庫斯科具有非常重要的政治與宗教地位。</p>
@@ -554,7 +558,7 @@
 <p>科里坎查原本是印加最重要的太陽神殿之一。</p>
 <p>據歷史記載，神殿曾裝飾大量黃金，後來在西班牙征服時遭到掠奪。</p>
 <p>西班牙人在原有印加建築基礎上興建聖多明哥修道院。</p>
-<p>我們在這裡看到兩種文明以非常直接的方式疊合在一起。</p>
+<p>在這裡看到兩種文明以非常直接的方式疊合在一起。</p>
 <p><strong>第三站：San Blas 聖布拉斯區</strong></p>
 <p>這裡是庫斯科最有藝術氣息的區域之一。</p>
 <p>街道狹窄，保留傳統石板路，聚集畫家、雕刻家、手工藝工作室與咖啡館。</p>
@@ -607,6 +611,9 @@
 <p>飛機離開秘魯時回想這十天所見到的古文明遺址、山脈、梯田與傳統村落。</p>
 <p>這趟旅行最值得回味的，不是單純看見了馬丘比丘，而是理解了印加人如何在高山環境中建立一個具有高度組織能力的文明。</p>
 <h1>埃及</h1>
+
+
+
 
 
 <h4><strong>從台灣出發，埃及十五日深度旅行：走進開羅、尼羅河與三千年的文明</strong></h4>
@@ -1676,9 +1683,1083 @@
 <p>將這趟十五日旅行定位為：</p>
 <p><strong>前半段認識法老文明，中段理解尼羅河與古代宗教，後半段感受伊斯蘭文化及現代埃及生活。</strong></p>
 <p>如此一來，帶回台灣的就不只是金字塔照片，而是一幅相對完整的埃及歷史與文化印象。</p>
+<h1>峇里島</h1>
+<h4><strong>峇里島十日旅行遊記</strong></h4>
+<p>台灣桃園出發｜印尼峇里島 10 天 9 夜</p>
+<p>峇里島給人的印象，通常是碧藍海水、白色沙灘、棕櫚樹、私人泳池別墅，以及悠閒的熱帶生活。</p>
+<p>深入島上的不同地區：</p>
+<ul>
+<li>南部：沙灘、海崖、海神廟與度假村。</li>
+<li>中部：烏布的藝術、森林、傳統村落與梯田。</li>
+<li>東部：古老宮殿、皇家水上花園與火山景觀。</li>
+<li>北部：瀑布、湖泊、山區與傳統村落。</li>
+<li>外島：佩尼達島的壯觀海岸線。</li>
+</ul>
+<h4><strong>一、峇里島：十天慢遊</strong></h4>
+<p>峇里島位於印尼群島中，屬於小巽他群島的一部分，面積約 5,780 平方公里。它是印尼最具國際知名度的旅遊島嶼之一。</p>
+<p>印尼大多數人口信奉伊斯蘭教，但峇里島則以峇里印度教（Balinese Hinduism）為主要宗教，形成非常獨特的文化環境。</p>
+<h4><strong>1. 峇里島的印度教文化</strong></h4>
+<p>峇里島的宗教文化與印度本土印度教有共同的歷史根源，但經過長期發展，形成具有地方特色的峇里印度教。</p>
+<p>主要信仰包含：</p>
+<ul>
+<li>Brahma：創造之神。</li>
+<li>Vishnu：維護之神。</li>
+<li>Shiva：轉化與毀滅之神。</li>
+</ul>
+<p>島上幾乎每個村落都有寺廟，每個家庭也有自己的家庭神龕。</p>
+<p>最特別的是每天早上及下午，許多居民會在家門口、商店、寺廟及道路旁放置小型祭品，稱為 Canang Sari。</p>
+<p>這些祭品通常以棕櫚葉編成小籃子，放入花朵、米粒、香及其他供品，象徵感謝、敬意與祈福。</p>
+<h4><strong>2. 三和諧哲學 Tri Hita Karana</strong></h4>
+<p>峇里島文化有一個很值得了解的觀念，叫作 Tri Hita Karana，意思是幸福與和諧來自三種關係：</p>
+<ol>
+<li>人與神明之間的和諧。</li>
+<li>人與人之間的和諧。</li>
+<li>人與自然之間的和諧。</li>
+</ol>
+<p>這個觀念反映在峇里島的農業、水利、村落與宗教制度之中。</p>
+<p>例如峇里島著名的 Subak 灌溉系統，不只是農田水道，而是將農業、水資源管理、寺廟儀式及村落合作結合在一起。</p>
+<p>2012 年，峇里島的文化景觀及 Subak 系統被列入 UNESCO 世界文化遺產。</p>
+<h4><strong>3. 峇里島十天的地理安排</strong></h4>
+<p><strong>十天九夜住宿配置</strong></p>
+<p><strong>南部努沙杜瓦 Nusa Dua</strong></p>
+<p>3 晚</p>
+<p>海灘、度假村、海神廟、烏魯瓦圖</p>
+<p><strong>中部烏布 Ubud</strong></p>
+<p>3 晚</p>
+<p>藝術、梯田、森林、寺廟與傳統文化</p>
+<p><strong>東部阿梅德 Amed</strong></p>
+<p>1 晚</p>
+<p>火山景觀、海岸、浮潛與漁村</p>
+<p><strong>南部沙努爾 Sanur</strong></p>
+<p>2 晚</p>
+<p>佩尼達島出海、海岸散步、返程休息</p>
+<h4><strong>二、機票、住宿與旅行方式</strong></h4>
+<h4><strong>1. 台灣到峇里島的機票安排</strong></h4>
+<p>從桃園國際機場出發，目的地是峇里島伍拉·賴國際機場（Ngurah Rai International Airport，DPS）。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>安排</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>出發機場</td>
+<td>桃園 TPE</td>
+</tr>
+<tr>
+<td>抵達機場</td>
+<td>峇里島 DPS</td>
+</tr>
+<tr>
+<td>航程</td>
+<td>直飛約 5.5 小時</td>
+</tr>
+<tr>
+<td>航班選擇</td>
+<td>直飛商務艙</td>
+</tr>
+<tr>
+<td>行李</td>
+<td>每人一件託運行李</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>如果兩人想把旅行品質提高，我會優先選擇直飛商務艙，而不是為了便宜機票增加轉機時間。</p>
+<h4><strong>2. 九晚飯店安排</strong></h4>
+<p>峇里島不同區域的景觀和生活型態差異很大，尤其南部海灘、烏布叢林與東部火山海岸，住宿體驗完全不同。</p>
+<p><strong>Nusa Dua：The Apurva Kempinski Bali</strong></p>
+<p>3 晚</p>
+<p><strong>烏布：Four Seasons Resort Bali at Sayan</strong></p>
+<p>3 晚</p>
+<p><strong>阿梅德：Mathis Lodge, Amed</strong></p>
+<p>1 晚</p>
+<p><strong>沙努爾：Andaz Bali, by Hyatt</strong></p>
+<p>2 晚</p>
+<h4><strong>3. 交通</strong></h4>
+<ul>
+<li>私人包車：主要觀光日使用。</li>
+<li>飯店接送：機場及住宿間移動。</li>
+<li>正規叫車服務：短程移動。</li>
+<li>快艇：前往佩尼達島。</li>
+<li>當地導遊：文化景點與寺廟參觀。</li>
+</ul>
+<h4><strong>三、峇里島十天九夜完整遊記</strong></h4>
+<h4><strong>第一天：桃園出發，抵達峇里島，入住努沙杜瓦</strong></h4>
+<h4><strong>抵達後的第一件事</strong></h4>
+<p>入境後，請飯店安排私人接機，直接前往南部的努沙杜瓦（Nusa Dua）。</p>
+<p>努沙杜瓦位於峇里島南部半島，是峇里島較成熟的高級度假區之一。</p>
+<p>這裡有大型五星級度假飯店、私人沙灘、餐廳及高爾夫球場，環境相對整潔安靜。</p>
+<p>入住 <strong>The Apurva Kempinski Bali</strong>，先把行李放進房間，再到泳池旁休息。</p>
+<p>下午沒有安排景點。</p>
+<p>在海邊散步，觀察當地人的生活。</p>
+<p>海灘上有人游泳，有人進行水上活動，也有許多外國旅客在躺椅上看書、喝飲料。</p>
+<h4><strong>第一頓峇里島晚餐</strong></h4>
+<p>晚上選擇飯店附近的峇里島餐廳。</p>
+<p>點了幾道傳統料理：</p>
+<ul>
+<li><strong>Nasi Campur</strong>：混合式飯，包含米飯、肉類、蔬菜、蛋及不同配菜。</li>
+<li><strong>Sate Lilit</strong>：將魚肉或其他肉類混合香料後，包覆在香茅或竹籤上燒烤。</li>
+<li><strong>Ayam Betutu</strong>：以香料醃製，再長時間燉煮或烘烤的雞肉。</li>
+<li><strong>Sambal Matah</strong>：以生紅蔥頭、辣椒、香茅、萊姆及椰子油調製的特色辣醬。</li>
+</ul>
+<p>這裡的香料味非常明顯，尤其香茅、薑黃、南薑及辣椒，構成峇里料理最鮮明的風味。</p>
+<h4><strong>第二天：海神廟 Tanah Lot、傳統村落與海岸夕陽</strong></h4>
+<p>參觀峇里島文化景點的第一天。</p>
+<p>早餐後，請司機前往西南海岸的海神廟。</p>
+<h4><strong>第一站：海神廟 Tanah Lot</strong></h4>
+<p>海神廟是峇里島最具代表性的海上寺廟之一。</p>
+<p>寺廟建在海岸外的岩石上，漲潮時岩石周圍會被海水包圍，看起來就像漂浮在海面上。</p>
+<p>這座寺廟與峇里島的海洋信仰有關。</p>
+<p>傳統上，峇里島的海神廟系統象徵對海洋、自然力量及神明的敬意。</p>
+<p>海神廟的歷史常與十五世紀印度教僧侶 Dang Hyang Nirartha 的傳說聯繫在一起。</p>
+<p>當海浪打在岩石上，白色浪花不斷飛濺，遠處的寺廟在陽光下顯得非常莊嚴。</p>
+<h4><strong>第二站：塔曼阿雲寺 Pura Taman Ayun</strong></h4>
+<p>這座寺廟是孟威王國歷史的重要遺跡，建於十七世紀。</p>
+<p>它以水池環繞的庭園、多層屋頂的 Meru 神塔及傳統峇里建築聞名。</p>
+<p>寺廟的名稱有美麗花園的意涵。</p>
+<p>沿著庭園慢慢走，看到寺廟裡不同層次的建築與雕刻。</p>
+<p>這裡也與峇里島的水利及宗教文化密切相關，並且是 UNESCO 峇里文化景觀的一部分。</p>
+<h4><strong>午餐：烤乳豬 Babi Guling</strong></h4>
+<p>中午安排品嚐峇里島非常著名的 Babi Guling。</p>
+<p>這是整隻乳豬以香料醃製後烤製的傳統料理，外皮酥脆，肉質帶有濃厚的香料味。</p>
+<p>搭配白飯、蔬菜、辣醬及豬肉配菜。</p>
+<p>下午回到飯店休息，晚上在海邊餐廳享用海鮮料理。</p>
+<p><strong>當日採買：</strong></p>
+<ul>
+<li>峇里島手工木雕。</li>
+<li>傳統巴迪克布料（Batik）。</li>
+<li>香料與特色調味料。</li>
+<li>當地咖啡豆。</li>
+</ul>
+<h4><strong>第三天：烏魯瓦圖海崖神廟、傳統 Kecak 火舞與金巴蘭海鮮晚餐</strong></h4>
+<p>前往峇里島最壯觀的海岸景點之一。</p>
+<h4><strong>第一站：烏魯瓦圖神廟 Pura Luhur Uluwatu</strong></h4>
+<p>烏魯瓦圖神廟位於峇里島南端的高聳海崖上，俯瞰印度洋。</p>
+<p>它是峇里島重要的海岸神廟之一，傳統上被視為守護島嶼方向的重要宗教場所。</p>
+<p>沿著石造步道行走，從高處可以看到海浪不斷撞擊懸崖。</p>
+<p>尤其站在懸崖邊緣往下看，海水呈現深藍色與碧綠色交錯，遠方完全沒有遮蔽物。</p>
+<p>這座神廟也與印度教僧侶 Dang Hyang Nirartha 的宗教傳說有關。</p>
+<p>參觀時要注意猴子。這裡的長尾獼猴會搶奪眼鏡、帽子、手機及食物，建議把所有容易掉落的物品收好。</p>
+<h4><strong>第二站：Kecak 火舞表演</strong></h4>
+<p>下午預約了 Kecak 舞蹈表演。</p>
+<p>這是峇里島最著名的傳統表演之一。</p>
+<p>表演者圍成圓圈，透過反覆呼喊「cak-cak-cak」形成節奏，沒有傳統樂器伴奏的方式非常特別。</p>
+<p>舞蹈故事通常取材自印度史詩《羅摩衍那》。</p>
+<p>故事主角羅摩與妻子悉多的遭遇，經由舞蹈、火焰及肢體動作呈現。</p>
+<p>這場表演最精彩的地方，是夕陽逐漸沉入印度洋時，表演場地的燈光與火焰開始出現。</p>
+<p>這是整趟峇里島旅程最值得安排的文化活動之一。</p>
+<h4><strong>第三站：金巴蘭 Jimbaran 海鮮晚餐</strong></h4>
+<p>晚上前往金巴蘭海灘。</p>
+<p>這裡以海鮮餐廳聞名，很多餐廳會直接在沙灘上擺設餐桌。</p>
+<p>選擇海景座位，點了：</p>
+<ul>
+<li>烤龍蝦。</li>
+<li>烤大蝦。</li>
+<li>烤魚。</li>
+<li>花枝。</li>
+<li>蛤蜊。</li>
+<li>椰子汁及當地水果。</li>
+</ul>
+<p>海鮮以炭火燒烤，搭配峇里島特色辣醬。</p>
+<p>晚餐時，海灘上逐漸亮起燈光，遠處飛機起降的燈光也可以看到。</p>
+<h4><strong>第四天：前往烏布，進入峇里島的藝術與文化中心</strong></h4>
+<p>離開南部，前往峇里島中部的烏布（Ubud）。</p>
+<p>車程會受到交通狀況影響，通常需要約一至兩小時以上。</p>
+<p>烏布是峇里島重要的文化、藝術與旅遊中心。</p>
+<p>這裡不像南部海岸以沙灘為主，而是充滿熱帶森林、河谷、稻田、藝術工作室與傳統村落。</p>
+<p>我們入住私人泳池別墅。</p>
+<p>房間外面就是綠色森林，早上可以聽到鳥叫聲，晚上則能聽見昆蟲鳴叫。</p>
+<h4><strong>第一站：烏布皇宮 Ubud Palace</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/2ue74zua3QwHkqXhat5bnq878r-QRU0GoVsEZDkmc6Z5uSroXJco0JGb-ZKXcDU8yk8zBBdjHHQ6KKarjTctVpTW187dc85VAxgIv3FLSgPMyaiYa7NIjTI061O9AVnuAj1BQ-KCSeNe1lZC9CupULsWa3jPwCLFjBhLMIizAh8?purpose=inline">Visitbali - Puri Saren Agung, Ubud Historical Heritage</a></p>
+<p><a href="https://visitbali.id/property/puri-saren-agung-ubud-historical-heritage?utm_source=chatgpt.com">visitbali.id</a></p>
+<p>烏布皇宮是峇里島傳統王室建築的重要代表。</p>
+<p>烏布地區過去有地方王族統治，宮殿保留許多傳統建築元素，包括雕刻石門、庭院、神龕及裝飾華麗的建築。</p>
+<p>它反映峇里島傳統政治、宗教與藝術之間密切的關係。</p>
+<h4><strong>第二站：烏布藝術市場</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/G_ISL7R22fXT-E57YZgQEsHWhpt0PiYbGfKWlPqYx4Tymk7DTmDzkmR22nrINkl-6gulADlLE8yOmh20CSDVzMhzq8CHmYaclXMttN1umqgShaEGtxuh8OGdiDqfCrAQOvbxS3pboIV3FpqcuwAehAIN5nSBSpsLYaZ8ZcBiQ8E?purpose=inline">Ubud Art Market: Bali's Handcraft Heart, Across the Street from the Palace</a></p>
+<p><a href="https://wayfar.co/places/bali/ubud-art-market-bali-s-handcraft-heart-across-the-street-from-the-palace?utm_source=chatgpt.com">wayfar.co</a></p>
+<p>這裡是購買峇里島手工藝品的重要場所。</p>
+<p>我們看到：</p>
+<ul>
+<li>藤編包。</li>
+<li>手工木雕。</li>
+<li>傳統布料。</li>
+<li>蠟染服飾。</li>
+<li>手工銀飾。</li>
+<li>裝飾畫。</li>
+<li>手工編織品。</li>
+</ul>
+<p>我特別喜歡峇里島木雕。</p>
+<p>雕刻內容常見印度教神話人物、神獸、花草及幾何圖案。</p>
+<p>我們買了一件具有傳統風格的木雕作品，準備帶回家作為裝飾。</p>
+<h4><strong>第三站：坎普漢山脊步道 Campuhan Ridge Walk</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/kX-QM3q0LkmtOps6wBwlAej9gUXylOegwu5_bLqXABErK9YV3tWj69wlilez-qBcBeuaARTA7UMvhAf44ww_5kyecqNY1BmnDccRUM1iQRtRTNGbgLXQmlZyOsogyU1gvzXhkhnm9_5FQXPuTcmF96mqXZZlFsl-Ism5LHc3yHY?purpose=inline">41 Places to Visit in Ubud, Tourist Places &amp; Top Attractions</a></p>
+<p><a href="https://www.thrillophilia.com/destinations/ubud/places-to-visit?utm_source=chatgpt.com">thrillophilia.com</a></p>
+<p>這是一條非常適合散步的自然步道。</p>
+<p>兩旁是綠色山谷、草地與熱帶植被。</p>
+<p>我們沒有趕時間，慢慢走，偶爾停下來拍照。</p>
+<p>這種行程其實比一天安排五六個景點更令人放鬆。</p>
+<h4><strong>晚餐：峇里島高級料理</strong></h4>
+<p>我們選擇烏布具有特色的景觀餐廳，品嚐：</p>
+<ul>
+<li>香料烤鴨。</li>
+<li>峇里島香料雞。</li>
+<li>烤蔬菜。</li>
+<li>椰奶甜點。</li>
+<li>當地水果。</li>
+</ul>
+<p>晚餐後回飯店享受私人泳池。</p>
+<p>當日兩人預算：NT$25,000</p>
+<h4><strong>第五天：德格拉朗梯田、聖泉寺與峇里島傳統農業文明</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/JVskx2zgIJcOxCzCEfgpaG-Yxjn7VwmZrrioyAUTALwb0V_rVv6BOPwtSaPA403II9UTIIjlKwvBkMPJY-PKZOIyv30TyDhGq_yj_GAZJ5T-BnqlYIof8gZ_qyt0VlDLZvgqEgsQN19QvjbyRxU_pC13iYZlHTvGBTvbTYptiQv9tRIYD70OCTGJ0R0cWGN8?purpose=inline">Panoramic view of beautiful rice terraces in Bali</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/AEXBclhBztA0iDQ-_3ZgTawttR3ElgYN9xQDsw1OTXTLrILgK7-lPArwW21q4UElEeiWBy_HP6xP5zckaddkQPwDlQNAUCks6TeU7-UjJSZc7Y1Ri-pzbx0aLR8ugCwxT_YDcFDZ82jBQb3-NO-s9_eJftY1cqPcC4nA5ESdhc8?purpose=inline">Ubud útikalauz – látnivalók, programok és hasznos tippek</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/1mmodQZlvBrq0zA5qJgsOmhy49orZucgs4NwWNgEyunEyWkZxeLdI6Eysm9l-oeReahGiyiMaBypNssnLmZNVAJgsyL0LnDUAHuzrN_ip2Omu4uTa-UFj4rxvfP2jC_H0f4AsEDIrs-QJpb8GuLzpnUpJm4VBkz-QGJ4cP0d-ZfZAm6Mx3yP6cmZd3jvv2Le?purpose=inline">Pura Gunung Kawi temple in Bali</a></p>
+<p>6</p>
+<p>今天是我認為最能理解峇里島文化的一天。</p>
+<p>如果說烏布是藝術中心，那麼烏布周邊的梯田與寺廟，就是了解峇里島傳統社會最好的地方。</p>
+<h4><strong>第一站：德格拉朗梯田 Tegalalang Rice Terrace</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/2HT6VLcb5vRAK51eEKS3EXkmrNkZm_ZHSQg58sBi60b_iWlFx37vMrnRsJkkwcFlWZaRQpFM75SZtMJyzCRX8FoLE_YREGszweW0ePmRtyUna-8uG5UsQG6_ii8cmduvhYfzAuINPWTH9cROwoorSN--5SMpWsnMpplbtObg6OY?purpose=inline">Bali All-Inclusive: Ubud Tour with Entrance Ticket and Lunch Included in Ubud | Pelago</a></p>
+<p><a href="https://www.pelago.com/en-SG/activity/p3ed63qm7-bali-all-inclusive-ubud-tour-with-entrance-ticket-and-lunch-included-ubud/?utm_source=chatgpt.com">pelago.com</a></p>
+<p>這裡是峇里島最著名的梯田景觀之一。</p>
+<p>梯田沿著山坡層層向下延伸，整片土地呈現不同深淺的綠色。</p>
+<p>我們沿著田埂步道慢慢走，看到當地農民正在整理稻田及灌溉水道。</p>
+<p>這時候才真正了解峇里島為什麼能夠發展出如此特殊的農業文化。</p>
+<p>峇里島不是單純依靠降雨種植水稻，而是透過一套非常成熟的水利合作制度來分配水源。</p>
+<p>這個制度稱為 <strong>Subak</strong>。</p>
+<p>它至少可以追溯至九世紀，農民透過村落與水利組織共同管理灌溉渠道，並由水神廟及宗教儀式維持水資源分配的秩序。</p>
+<p>UNESCO 將相關文化景觀列為世界遺產，範圍包括五個稻田景觀及其水神廟。</p>
+<p><a href="https://www.google.com/s2/favicons?domain=https://whc.unesco.org&amp;sz=32">image</a></p>
+<p>UNESCO World Heritage Centre+1</p>
+<p>這讓我們想到之前在秘魯看到的印加梯田。</p>
+<p>兩者都是古代居民因應山區地形而發展出來的農業工程，但文化制度與宗教背景卻非常不同。</p>
+<h4><strong>第二站：聖泉寺 Tirta Empul</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/AEXBclhBztA0iDQ-_3ZgTawttR3ElgYN9xQDsw1OTXTLrILgK7-lPArwW21q4UElEeiWBy_HP6xP5zckaddkQPwDlQNAUCks6TeU7-UjJSZc7Y1Ri-pzbx0aLR8ugCwxT_YDcFDZ82jBQb3-NO-s9_eJftY1cqPcC4nA5ESdhc8?purpose=inline">Ubud útikalauz – látnivalók, programok és hasznos tippek</a></p>
+<p><a href="https://www.magyarulutazom.com/post/ubud-bali-utikalauz?utm_source=chatgpt.com">magyarulutazom.com</a></p>
+<p>聖泉寺是峇里島非常重要的印度教寺廟。</p>
+<p>這裡以天然泉水聞名，當地人相信泉水具有神聖的淨化意義。</p>
+<p>寺廟內有多座石雕出水口，泉水流入長形水池。</p>
+<p>許多當地居民會進行 Melukat 淨化儀式。</p>
+<p>我們參觀時，看到不少家庭帶著孩子前來祈福，也有人穿著傳統服飾進行儀式。</p>
+<p>導遊向我們解釋，這不是一般的戲水活動，而是一種宗教行為。</p>
+<p>如果遊客希望參與，應先了解當地規範、穿著適當的紗籠，並尊重儀式進行方式；不是每個水池或出水口都能任意使用。</p>
+<h4><strong>第三站：貢農卡威 Gunung Kawi</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/EIs9vvX_iGed7q0fKfIdQDCRr_Xk1jXRbJX7lLURY04p6FhyY0xZU8VqI_1jTCpIgsG7mpu82o-1suO7CeB_mxd-Iv-uXWsLY81wVE_aRHMo7sT1Z0PBat-nULG9tt_Uxh0AXzS-2Xbq1hFnaCZM7N_oI6mEncOcqQfA0cPg3zrj1pdL2eu7S9qyVwxrBmhS?purpose=inline">Pura Gunung Kawi temple in Bali</a></p>
+<p>這是一處非常特別的古代石刻遺址。</p>
+<p>山谷中有大型岩壁雕刻而成的神龕式建築，與周圍的河流、森林及稻田融合。</p>
+<p>這些遺跡通常被認為與十一世紀峇里王室有關。</p>
+<p>從入口走下石階，需要經過一段稻田及小溪。</p>
+<p>走在這裡，會感覺自己真的進入了另一個時代。</p>
+<h4><strong>午餐：峇里島傳統烤鴨 Bebek Betutu</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/hE2L3j36gP36c901tTpuxREceHg-aPlnDDIeOWeGuAu6x2OcX4fPNKg9300_A-VbAtG7Leh09op-U3nGLnF4YZptKQysz7gEKj__X5EDeQ2-0UKlyJMcF-kKFRMeKqPm6qvzjVpHWEpJg-DIDea_iyDNOug_NnW32Cjz79xCa58?purpose=inline">Bebek Betutu: Balinese Slow-Cooked Stuffed Duck (Traditional Recipe) | The Cookbook</a></p>
+<p><a href="https://thecookbook.ai/recipes/bebek-betutu-balinese-slow-cooked-stuffed-duck-rcov0hEx?utm_source=chatgpt.com">thecookbook.ai</a></p>
+<p>今天午餐特別選擇 Bebek Betutu。</p>
+<p>這道料理以鴨肉搭配大量香料，經過長時間燉煮或烘烤，使肉質軟嫩並充分吸收香料味。</p>
+<p>搭配米飯、蔬菜及辣醬，非常具有地方特色。</p>
+<h4><strong>下午：烹飪課程</strong></h4>
+<p>我們預約了兩人專屬的峇里島烹飪體驗。</p>
+<p>老師先介紹香料：</p>
+<ul>
+<li>薑黃。</li>
+<li>南薑。</li>
+<li>香茅。</li>
+<li>紅蔥頭。</li>
+<li>大蒜。</li>
+<li>辣椒。</li>
+<li>石栗。</li>
+<li>檸檬葉。</li>
+</ul>
+<p>接著一起製作峇里島香料醬 Base Genep。</p>
+<p>這種香料基底可以用來料理雞肉、魚肉、豬肉及蔬菜。</p>
+<p>最後我們自己完成一桌峇里島料理，這比單純在餐廳吃飯更有趣。</p>
+<p>當日兩人預算：NT$22,000</p>
+<h4><strong>第六天：巴杜爾火山日出、巴杜爾湖與咖啡園</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/DJY_uPJPsoVbgNC5IjCxx00VjMkHNBMwY8vuAvQoYvM4GMm1XrL6pmCQmUW6Fyqd8AstCdQOgW_ZzZHemZeDF-zIF0Pl3YwU7SDmYL5p8YU2HhZRYw0g5tEN_sw9Kb8gwodZW3YoIO0u8NzHy--cn7m_dvEqGB7QnL6-mFTyA926hN5tyqUWqotphlNlC4CU?purpose=inline">Just before sunrise on Mount Batur, Bali.</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/IcxSjusLAjrYFU_MEnx1MSYSldmSpoL9vOdhu7G69DYJna_2HZ_8inyHsSk1p-niA-5yHKQSrc3fa1cts58JzT2zCrLS1X7cgjPcaWZGQZHRO6bpdm5pQl3OXj7t6Dk23Hql_eltumpueZFSr0HetV1HPGULMEIIvK2bCT5QOak?purpose=inline">Mount Batur, South Batur - Book Tickets &amp; Tours | GetYourGuide</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/KVOpsWjfuKgIWLZCX2glWmyZyT5kZ9mS0a8yS0npqfmG2wQO1PLzdfNAC4Y0u-3fH3MYAkw3ocRNQk3CfpvEmdG3h34GcF0QNgxQx5EJEL3zlERZQTMakuTyVRgnP1Lv7gecjyZtR4oyYYWw48Sd1pbqbGzp6MhJ7t_D_FNQ9puQB14-f-yzSFdsVqwfP3n_?purpose=inline">Aerial view of the natural scenery of Mount Batur, Kintamani, Bali, Indonesia</a></p>
+<p>10</p>
+<p>今天我們決定早起，前往峇里島最著名的火山地區。</p>
+<h4><strong>第一站：巴杜爾火山 Mount Batur</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/vmkeNjKU_ucf8qojEM2LoBiw0uGMtTcdZHjLmzJ7F3bUx95S70qrBfyZrT4Fp-Dwjhow8l6YPoAwxN5GWudFVOvfkI_-hLrhpAjKIPyh_agviv-FuV6YCQTdLtQXyi22wEtHYE3YcyBmGDfTPrDsTts_T0iVTRsQZRZ_2YzgM1nLl3Ylcja-b_mWdQQg-Dp5?purpose=inline">Scenic view from the top of Batur volcano Bali</a></p>
+<p>巴杜爾火山位於峇里島中北部的金塔馬尼地區。</p>
+<p>它是活火山，周圍有大型火山口地形及巴杜爾湖。</p>
+<p>我們原本考慮參加清晨登山行程，但考量旅行已經進入第六天，而且兩人希望保留體力，因此選擇較舒適的觀景方式。</p>
+<p>凌晨約四點半起床，搭車前往觀景區。</p>
+<p>天色還沒有完全亮，遠方的山脈只有黑色輪廓。</p>
+<p>過了一會兒，東方逐漸出現橘紅色的光線。</p>
+<p>當太陽從山脈後方升起時，整個火山湖及周圍山谷慢慢顯現。</p>
+<p>這個景象非常壯觀。</p>
+<p>我們看到火山地形、湖泊、森林及遠處的農田，才真正理解峇里島的土地為什麼如此肥沃。</p>
+<p>火山活動帶來的礦物質與地形，對島上的農業有重要影響。</p>
+<h4><strong>第二站：巴杜爾湖 Lake Batur</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/wcXR7S7BhHU47HHLLmteEkbviVWoOJixy7eKtdiWzwVLuwmKutybhBlfrQUoWSApAjlKtBQUDmNETgvQ_BwSue9U7h8cMBNSadFJmSWXYcFVCZmt2FJfsDDEpeBGVQtKcTh7ezgKPquTtUpYBci3UVG97QNh0fBEbo-PZM6A6lUGn-N7KEHHXTE61d260yj3?purpose=inline">Panoramic landscape of Batur volcanic caldeira in Bali Indonesia</a></p>
+<p>巴杜爾湖位於火山口內，是峇里島重要的淡水湖泊。</p>
+<p>湖面周圍有山區村落及農田。</p>
+<p>這裡也是當地居民生活與農業的重要水源之一。</p>
+<p>我們在湖畔停留，拍攝火山倒映在水面上的景色。</p>
+<h4><strong>第三站：金塔馬尼咖啡園</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/RYbQnYTyxva5EhmG98xULdMLc8vhskuNrqXhy5nQMdeAiBU7foHcsReNOrAjZLK3fukLMP0S09Eaq0Lt0HMpW02iyRVB2PSZq-EaRnpEzIBVqckq38atIY_Kv3EKLBVPzCvlPSI0w3Hz97fplExm7quz_Binm3Y3sXMxrRImPwM?purpose=inline">Dukung Petani Lokal, Tomoro Coffee Suguhkan Kopi dari Kintamani Bali</a></p>
+<p><a href="https://www.suara.com/lifestyle/2024/01/20/045000/dukung-petani-lokal-tomoro-coffee-suguhkan-kopi-dari-kintamani-bali?utm_source=chatgpt.com">suara.com</a></p>
+<p>峇里島的咖啡也相當有名。</p>
+<p>金塔馬尼地區種植咖啡的環境良好，尤其高地氣候與火山土壤，形成具有地方特色的咖啡風味。</p>
+<p>我們參觀咖啡園，認識：</p>
+<ul>
+<li>阿拉比卡咖啡。</li>
+<li>羅布斯塔咖啡。</li>
+<li>咖啡果實採收。</li>
+<li>日曬及水洗處理。</li>
+<li>烘焙程度與風味。</li>
+</ul>
+<p>接著品嚐不同種類的咖啡。</p>
+<p>我特別喜歡當地的阿拉比卡咖啡，帶有較清爽的酸度及堅果香氣。</p>
+<p><strong>購物：</strong></p>
+<p>我們買了幾包當地咖啡豆、香料及可可產品，作為回台灣的伴手禮。</p>
+<p>特別提醒，Kopi Luwak 麝香貓咖啡雖然知名，但生產方式涉及動物福利問題，若要品嚐或購買，應確認來源及生產方式，避免支持籠養動物的業者。</p>
+<h4><strong>下午：返回烏布休息</strong></h4>
+<p>今天早起，下午就不再安排太多活動。</p>
+<p>回到飯店後，我們在私人泳池游泳，享受 SPA，晚上吃簡單的峇里島料理。</p>
+<p>當日兩人預算：NT$25,000</p>
+<h4><strong>第七天：東峇里島皇宮、梯田與阿梅德火山海岸</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/hycMRWcJlVlcCOh_pw9pqz0US-GoAwH8b5tEeW9c1oUNS-ke-uMK1-npEyU7wwlr4kUQbyYoJrYciv7B9fEnVMqRtprPPBAsbFOhshF0JrYhexnLVds4NzmPdrXPBxJb24sLRL91jW6yPDO646UOrYTTQh_IUBBsPYOAuVPFr9I?purpose=inline">Bali-Urlaub 【Reise-Tipps · Sehenswürdigkeiten · Highlights】 Reiseziele</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/oI-bR0i5_XaOPt9AmAun9cFtSpwj3NCX0m6DDF9qeOoLTjmZ6Z4gvoGA4Bj3_eQNj5cxgNm3RbSgXvb6x1KIFRqcNf5bDgsAzeRYcUXqoQ5hZKILBARXWmh_v1lJR7HaiBDQ3xa0n1ayJvLFf8NwodPtyn66jGMizCA5QJqsHXaccrAD8qJ0MdB2yvHwpBUQ?purpose=inline">Pura Agung Lempuyang temple</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/iR32laN3KztfcUurKEE9lqksfqYJE2EPCRmFUFCPGYkEoTfUlouINTJDATSvuSIQ1xydUVjQKAZrgzMYJlG78x8hEHDBln5fO-FWT74pEsdfKGaEmDvF7TLRk-KtCq7iilXAikC-MjuQMXc4TpOYLLknuKiUSXFta9NnSEtqTC4?purpose=inline">Rice fields in the Sidemen Valley, with Mount Agung in the background, Bali, Indonesia - Bing Gallery · Peapix</a></p>
+<p>7</p>
+<p>今天我們離開烏布，前往東峇里島。</p>
+<p>這一區的觀光客比南部及烏布少一些，但歷史文化與自然景觀非常豐富。</p>
+<h4><strong>第一站：蒂爾塔岡加 Tirta Gangga</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/ud4VzAbnHlbzERksUvQLN28sB_onV9njSqirGF0Vw8f-98ApRTEOh2_1X1tFw7QOK7qpW_Y4Y41ycBQFsTcZA0xp52cwGU_xg7iMsRtEWcWYndO7l3EIlD9LRGtJHzJDxYD8zalpK0YE9Ar6tDNLSLpQbIWFu-7ocFeuhPVsjG8zzG_5AwduO5j91ZakCspJ?purpose=inline">Water Palace of Tirta Gangga in East Bali, Indonesia</a></p>
+<p>這是一座非常漂亮的皇家水上花園。</p>
+<p>它由峇里島卡朗阿森王室在二十世紀中期興建，名稱具有聖水之意。</p>
+<p>園區內有：</p>
+<ul>
+<li>石雕噴泉。</li>
+<li>魚池。</li>
+<li>水中步道。</li>
+<li>傳統雕塑。</li>
+<li>綠色庭園。</li>
+</ul>
+<p>我們沿著水池中的石板步道行走，看到許多大型錦鯉在水中游動。</p>
+<p>這裡的設計融合峇里島傳統宗教建築與歐洲園林風格。</p>
+<p>與烏布的森林景觀相比，這裡呈現出完全不同的美感。</p>
+<h4><strong>第二站：倫普揚寺 Pura Lempuyang</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/oI-bR0i5_XaOPt9AmAun9cFtSpwj3NCX0m6DDF9qeOoLTjmZ6Z4gvoGA4Bj3_eQNj5cxgNm3RbSgXvb6x1KIFRqcNf5bDgsAzeRYcUXqoQ5hZKILBARXWmh_v1lJR7HaiBDQ3xa0n1ayJvLFf8NwodPtyn66jGMizCA5QJqsHXaccrAD8qJ0MdB2yvHwpBUQ?purpose=inline">Pura Agung Lempuyang temple</a></p>
+<p>倫普揚寺以著名的「天堂之門」聞名。</p>
+<p>從寺廟大門望出去，可以看到遠方的阿貢火山。</p>
+<p>這個畫面非常有名，也吸引大量攝影旅客。</p>
+<p>但我們並沒有把它當成單純拍照景點。</p>
+<p>倫普揚寺是峇里島重要的宗教寺廟群之一，具有深厚的宗教歷史。</p>
+<p>參觀時必須穿著紗籠、遵守祭祀規範，並尊重當地信仰。</p>
+<p>另外，這裡的山路及寺廟階梯較多，應預留體力及時間。</p>
+<h4><strong>第三站：西德門 Sidemen 山谷</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/QZExgYQK3-gaEajwdB50uzrvwuOnI1pUoLb6UoNdcKXcg0WGp_Ty68tqAUyzFjxqj_paHc9bChg-ec5ytUeTxajZkN6Vp88zpFWYUeuH8dVNMwcnO7X_02VQ6FgipyD_4RHWnxEEm_hqhAqa5kFtzYqJeA7s5PtyHqRrdJyQUmCI_pMoVBqmFC8EiP3X36ZK?purpose=inline">Mount Agung (Gunung Agung) and the Sidemen valley. Bali</a></p>
+<p>西德門是我很喜歡的峇里島景觀區域之一。</p>
+<p>這裡沒有南部海岸那種大型度假村的熱鬧，也沒有烏布市中心的商業化程度。</p>
+<p>山谷中有稻田、傳統村落及遠方的阿貢火山。</p>
+<p>我們在當地餐廳吃午餐，點了烤魚、椰子飯及傳統蔬菜。</p>
+<p>之後參觀當地織布工作室，了解峇里島傳統紡織技術。</p>
+<p>這裡有些織品使用傳統手工染色及織布方式製作，特別適合購買有地方文化價值的作品。</p>
+<h4><strong>第四站：抵達阿梅德 Amed</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/slgEMNrdRAHO3XUcBGPoFkG8oOoiyku-7Wc9YNo3hI8SA9UQWaOT7EqoNAnyJjobDemYlIz_EaKsevcwqVc2_4RNDTgck_jZsds3S5tS8FCdfh-QGm9yyu4BRDxv-UTfrivdGUReyxWsJJG8n2tzOkovPgkYM3VWu6j7IYMDzYF1lcPI42QAx8b7z1vjecfa?purpose=inline">Aerial view of Amed village in Bali with fishing boats</a></p>
+<p>下午我們抵達東部海岸的阿梅德。</p>
+<p>這裡以黑色火山沙灘、漁村及浮潛活動聞名。</p>
+<p>海岸上可以看到傳統的 Jukung 漁船，船身細長，兩側有支架，適合在近海捕魚。</p>
+<p>我們入住海景精品飯店。</p>
+<p>傍晚在海邊散步，遠方可以看到阿貢火山。</p>
+<p>晚上選擇海鮮餐廳，吃烤魚及當地蔬菜。</p>
+<p>這一天最有趣的地方，是感覺自己真的離開了熱門觀光區，進入較傳統的島嶼生活。</p>
+<p>當日兩人預算：NT$30,000</p>
+<h4><strong>第八天：阿梅德海岸浮潛，前往沙努爾</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/yWSe9Xi_AHaQDkpSlK7fubvcHQTDY7aAnKudOePEaLtLy1u_JHkX0SFn1IC6pyqWbOJCxIcbFKFAeiMavMmoOflHzKtJ_7eKF3-MkYF48PosQWiwbOHPReRu5VYwohcbsrYuYoTnGEuRXHlxrYjk3X3mXKZq5SpXjsLop2sI9uM?purpose=inline">Amed Bali Snorkelling: Japanese Shipwreck &amp; Vienna Beach - Full Day Cashback 10% on 2024 Entrance Ticket Prices!</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/pymphgWRY8esI8magL8dY9Tm6jjOxuGcDErC2VDaZq8oc6k2SI-8Pm_Ra7KvsFamaXqrPkXJQPCBZZZGck-RtRic5bi-ZbipAgbFvNkSC5xviE63R605J2hsMi7TMk2Br_jrWJub_8cC0-BhFNFeiwZ6yHV-GT5tzYE-Vv4kcWU?purpose=inline">The Loop: Bali — 5-7 Day Island Circuit | IslandDrive | IslandDrive</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/etACLoPMODYAm6t-HBReXYOS-nnjPXMHSVb2-uymWuIahJEz0BajGH5psRXpw815ghvl5TL3Q-JC6NonPW6MZeZh4Oi_oHH5xJrDgqkt-6g16SQB2sWm2N-ovldixt0rCIx_06-t2QEYheMPI0xi_HhTmpGgyI41M2cYZBxyGaI?purpose=inline">eL Hotel &amp; Resort Bali Sanur, Denpasar: Hotel Reviews, Rooms &amp; Prices | Hoteles.com</a></p>
+<p>9</p>
+<p>今天早上，我們沒有急著出門。</p>
+<p>阿梅德最適合的旅行方式，就是慢慢享受海岸。</p>
+<h4><strong>第一站：阿梅德海岸浮潛</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/QtUtiOe1aPaeXm62R1i0m2tk8VKZBuTZpRPyq0Bdw-83_KV6qxWOmqcEe6jnBWRZ-mKRZ1PlAdmDDmRZ881q4bbxcfa-4pchdua09DMCjUFfZwp7Y0xBr-KS-YxmbSNZn7Ns8qYJvNmXZ3sHWHzdhQXdui_aT7KUWJ-fGQEkUgc?purpose=inline">Bali: Amed, Jemeluk &amp; Lipah Beach Snorkeling Adventure | ®ExcursionMania</a></p>
+<p><a href="https://excursionmania.com/bali-amed-jemeluk-lipah-beach-snorkeling-adventure-e1362?srsltid=AfmBOoq4474-CzMkRDUxoF5i1aMZx1wGJism_YzQv9PcFjouB5wDYyiW&amp;utm_source=chatgpt.com">excursionmania.com</a></p>
+<p>阿梅德周邊有多處適合浮潛的地點。</p>
+<p>我們選擇由當地合法業者安排的導覽，準備好面鏡、呼吸管、救生衣及防曬用品。</p>
+<p>海底可以看到珊瑚礁、小魚及熱帶海洋生物。</p>
+<p>阿梅德附近還有著名的 USS Liberty 沉船潛水點，但它實際位於鄰近的圖蘭本（Tulamben），不是阿梅德海灘本身。</p>
+<p>如果有潛水證照，可以考慮參加沉船潛水；沒有經驗則以適合自身能力的浮潛活動為主。</p>
+<h4><strong>第二站：當地漁村與海鮮午餐</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/0U5zGKawBlMTA4EyuNPtBmVlvObWAqNuqis2yvOUcQrWcGWRlEWpJyXdTY3bJ7o3dVtmcecuKBVuWOxnXp6aWuTnO-FiHo4qkVbNTd5urHWUbcZyv_kse2NFXLL3ZfiWqxeH2vlKSCCfWV13wgVg5e4C0y9wptgpGUw7EGUi3KI?purpose=inline">Bali, Indonesia Travel Guides</a></p>
+<p><a href="https://wayfar.co/asia/indonesia/bali?utm_source=chatgpt.com">wayfar.co</a></p>
+<p>我們在海邊看當地漁民整理漁網、修理船隻。</p>
+<p>這裡的生活節奏比南部慢很多。</p>
+<p>午餐吃烤魚、炒空心菜、白飯及當地水果。</p>
+<p>接著搭車前往沙努爾。</p>
+<p>這段路程相當長，因此我們選擇私人包車，途中安排休息。</p>
+<h4><strong>第三站：沙努爾 Sanur</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/7dLCQWtA0od2KLcDD5FXYbRqdzksWMy7hjo5ZlwK3hcu9GHuLbIFmRAZJwt7fQSwqXoVJMUs2hTPoWhZQmTWP2Rmlfd5wHpU0h-qmYyKQYMXjjHr8Kl8xBRoPvO3cdWLl7kvw63aRUhXtrVjQfA4x61aTjsvbhyNf_Mtsv5A-A8?purpose=inline">Tips Liburan ke Pantai Sanur Bali agar Momen Healing Makin Berkesan - 3Second</a></p>
+<p><a href="https://3second.co.id/blog/traveling/pantai-sanur?utm_source=chatgpt.com">3second.co.id</a></p>
+<p>沙努爾位於峇里島東南部，是相對平靜的海岸度假區。</p>
+<p>與庫塔、塞米亞克相比，沙努爾沒有那麼熱鬧，海岸步道很適合早晨散步。</p>
+<p>這裡也是前往努沙佩尼達的主要快艇出發區之一。</p>
+<p>我們入住海邊飯店，傍晚到海岸散步。</p>
+<h4><strong>晚餐：海岸餐廳</strong></h4>
+<p>我們選擇一家景觀餐廳，吃印尼炒飯 Nasi Goreng、炒麵 Mie Goreng、烤蝦與水果甜點。</p>
+<p>當日兩人預算：NT$24,000</p>
+<h4><strong>第九天：努沙佩尼達島 Nusa Penida，峇里島最壯觀的海岸景色</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/kuS9ZkYuzI8r_kYZbut0nodY0i_Y6db2aAtOUfgc5yGrPbCBMqxx7WSmfyQ0lA-0C-96mXCnuI0bx5NMIanTHcXwbT2eCdIT0LKFim_f40Q9Q9NK8C8VNEV5244sLOC-k2KQ0KZ6_pdHK34p316Yz8XJlqpvnAovbgJsfmOP31E?purpose=inline">Bali: Land of Sunsets &amp; Serenity Holiday Deal Package</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/OkTt9pPJQL09-8MEXGYvie2Mdxfy_oJpjOQfsZu6Ra_25Mfkx17xf0srjXfvX0vPl53scV1JMKiAgdeRaciTalEAGFifVK_B2jSgzzvOo-2Apd7wFhmpPTpX_3hPjL5OUirJL-mrca2dHE9QDkfUTd5byiVaWTqhBis9BjZiq30?purpose=inline">One Day Nusa Penida East</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/tRGt2RyYPHwGUrByIXfE0hFQpXdKRdcnpVtZ5VEwwKij_w1avioWJj00_wLJFssRYCbDSKQGnly0MS6Hen8DAhGKaJEb2_UIm6muzBoxqE7Lfh59XS6dI77TjZXz0PG8BPrLyT7I-Z4RgOtqNTED42_dzSqYyf9atOZGwSkAX-I?purpose=inline">Check Out Our Guide To The Lesser-Known Nusa Penida Island</a></p>
+<p>7</p>
+<p>這是我們整趟峇里島旅行中，最期待的自然景觀行程。</p>
+<p>努沙佩尼達（Nusa Penida）是峇里島東南方的一座島嶼，地形以石灰岩懸崖、海蝕地形、白色沙灘與清澈海水聞名。</p>
+<p>從沙努爾搭乘快艇前往，船程通常約 30–45 分鐘，視海況及船班而定。</p>
+<p>我們預訂私人導覽與包車，不參加人數過多的一日團。</p>
+<h4><strong>第一站：Kelingking Beach 精靈沙灘</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/K7JTvKEGMbggA-bi6QylBDWGUJENP9st-Td76k05sf6HfpB0erpo-SDpRwN5VGvYciGJMQVVV29inC89uId5U4uqqN26sLn4E4wMpkrfSg8jkOLQ3yts3fWd8BkZwjaZBLFX3CciOrw_L0nnI89UbJqwZ1kXgQ_THg3JfGtKrWw?purpose=inline">Članki — zgodbe in vodniki za avanturiste — Avanture.si</a></p>
+<p><a href="https://avanture.si/clanki/?utm_source=chatgpt.com">avanture.si</a></p>
+<p>這裡是努沙佩尼達最有代表性的景點。</p>
+<p>從高處俯瞰，懸崖的形狀像一隻恐龍的頭部與背部，因此有 T-Rex Cliff 的稱呼。</p>
+<p>下方是白色沙灘及深藍色海水。</p>
+<p>我們站在觀景平台上，看到海浪沿著海岸線不斷拍打。</p>
+<p>這個景色真的非常漂亮。</p>
+<p>不過，下方沙灘的步道陡峭、曝曬且具有風險，沒有足夠體力及合適裝備時，不建議貿然下行。</p>
+<p>我們選擇在觀景區欣賞風景，不為了拍照而冒險。</p>
+<h4><strong>第二站：Broken Beach Pasih Uug</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/gH3EQhUWKVYuF7L-iHROCrcqMU4Uss6gPvCLxndELqCXlpsXUYcu9I7s08aXkncj6YEsydkmdOFrMEnfZA2xbWAKgPvz_dYZWOrDIhK_8fBawWUVRY9P99qLQIRllJ7KrxHHB7wGthKRr81fzDQEPJXS5tMgFqqtOU1BrKrISSD8o6iB6g_ig1JwGWbr4aNf?purpose=inline">Landscape over Broken Beach in Nusa Penida, Indonesia Angel's BillaBong Beach. Popular tourist destination Bali</a></p>
+<p>這是一個由海浪長期侵蝕石灰岩形成的天然海蝕地形。</p>
+<p>岩石中間形成拱門，海水可以穿過岩洞進入內部。</p>
+<p>從高處看，就像一個天然的圓形海灣。</p>
+<p>我們沿著周圍步道散步，觀察海水及岩石的變化。</p>
+<h4><strong>第三站：Angel's Billabong 天使浴池</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/gCwVe8rvDPKTFCxLvuEls-YuCC7BDei8ueuPmZ0OEs1J9anpz4JaOg1VfuqvB7j4EpRkG3enjXPPqQj8j3vG2_PCI1UAB92xp0G5VvAscsyXHLOmQ7mGk-lX4WTkRMg7H6dt1X_7zLLcSu0XCh6Kz1-mLxwqDk-aipsUBWOG4PY?purpose=inline">Angel's Billabong, Nusa Penida - Book Tickets &amp; Tours | GetYourGuide</a></p>
+<p><a href="https://www.getyourguide.com/angel-s-billabong-l89291/?utm_source=chatgpt.com">getyourguide.com</a></p>
+<p>這是一處天然岩石潮池。</p>
+<p>當海水條件適合時，池水呈現清澈的綠藍色，與遠方海洋形成非常漂亮的對比。</p>
+<p>但這個地方海浪變化很大，漲潮或浪況不穩時可能非常危險。</p>
+<p>我們只在安全觀景區拍照，不下水。</p>
+<h4><strong>第四站：Diamond Beach 鑽石海灘</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/KZmzJ5NMFYoUazWihhZ9LiBzp0gekxSo8es_dPFPcHhF2EWWEdECEvmEvRDk6ysjBUbcc3PmKzk19rcPkyvrTgiIA80wgGuHEQqcVfXFhCCOh8Aldwj-ia-vvjFzQ4QnDf3MCp-DBPx1p7l7wEyviJGUg9I-GCXAyRtWy3inahs?purpose=inline">Tours por Nusa Penida | Traslados, esnórquel y lugares de interés de Bali</a></p>
+<p><a href="https://www.bali-tickets.com/es/nusa-penida/?utm_source=chatgpt.com">bali-tickets.com</a></p>
+<p>如果時間與交通條件許可，這裡是很值得安排的東部海岸景點。</p>
+<p>白色沙灘、石灰岩尖峰及碧藍海水構成非常美麗的景觀。</p>
+<p>這裡的階梯同樣陡峭，應依體力決定是否下到沙灘。</p>
+<h4><strong>午餐：島上海景餐廳</strong></h4>
+<p>我們選擇簡單的印尼料理，避免吃得太飽影響下午活動。</p>
+<p>下午搭船返回沙努爾。</p>
+<p>晚上回到飯店後，安排 SPA 與按摩，讓前一天及今天的疲勞得到舒緩。</p>
+<p><strong>這一天的心得：</strong></p>
+<p>努沙佩尼達的自然景觀非常突出，但它並不是交通便利、道路平坦的度假島嶼。</p>
+<p>部分道路顛簸，景點之間移動也比地圖顯示的距離花費更多時間。</p>
+<p>因此，我們覺得包車、選擇少量重要景點，比一天硬塞六七個地方更好。</p>
+<p>當日兩人預算：NT$30,000</p>
+<h4><strong>第十天：沙努爾悠閒早餐、最後採買，返回台灣</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/cDm_uzojnsCZZOxYd6ixv5II3LnB0MDV8J1fdL4revEGweAvTW_vJN4vn1S_bkvpwAqQ3N2E49rA9Joaz1Q6IlZ7FGjucLElbubI7f9pLWE3VTJUzYAI6RcI6DSTUoCNLZWL-a_8B-PxxWr71m3sfFpmAKA4qf8b10GJhzikunw?purpose=inline">Party Planner Sanur Bali — Boat, Beach &amp; Birthdays</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/SJTvoUIDF2CxbaVItkW68x2E2cEdcsp33WBDIEsOZ8aXvPVXiQ06MG-Yf7S1hWJIJ_f2lwJ7KAO0_JzGLACMOjuN0zMjc0aGItiUZm6meQeQAuVr6N_mLeMpAEHgrEWl2UOt9NfGzeUzjYv4Qdq-ww3cTaEMe37S9RSUh5Xj7Fk?purpose=inline">Luxury Couple Retreat in Bali - Ubud Nyuh Bali Resort</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/h-dCJWE804ypGK_e871fYPGb6Qzp2ZxzVW7i2RCCKrCXnvCd-xVlBSdzRNP0zVJPRmdhbYPjTdNcrFihG4QTWrUIhGZKwx8I3YzyCRCWsxW4Xy4uEk_kREIMz2iz8FUPAqumPfrh3vgOoJNcfu7hhXvg3eiG08P6Kl7TNxrLZHg?purpose=inline">What to Buy in Bali: Worth It or Tourist Filler?</a></p>
+<p>11</p>
+<p>最後一天，我們決定不再安排長途旅行。</p>
+<p>早上在飯店享用早餐。</p>
+<p>餐點包括：</p>
+<ul>
+<li>印尼炒飯。</li>
+<li>新鮮水果。</li>
+<li>雞蛋料理。</li>
+<li>麵包。</li>
+<li>優格。</li>
+<li>峇里島咖啡。</li>
+</ul>
+<p>吃完早餐後，我們沿著沙努爾海岸步道散步。</p>
+<p>這裡的海浪比較平緩，早晨有不少居民散步、慢跑及騎腳踏車。</p>
+<h4><strong>最後採買</strong></h4>
+<p>我們將最後的購物時間留給當地商品。</p>
+<p><a href="https://images.openai.com/static-rsc-4/QIpwJZQolwdGRDZUqQGflItpoRkzbA2w1Pf8w5eb9dIpF1N1t4k93fXPCi7nPqf5LSP720ztgQcPflLyAtjlBjC0zNuCU8S12tmwe2DeGnvxy7W6OZ_G9i1PB4lVifTkS9DcAAl8nvZyS-9Zl-q5Y5CerFiDUJdsljWSHLxs0vex4K6QTYpPWxLtBTlVfuGD?purpose=inline">colorful Balinese sarongs for sale in Ubud, Bali</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/02WEKurvqaUc9pDdZxK2kuNhu7UycA6M6fKn8za4HnKVyQQ_DFQ0mHTXix6D9upqhXuEw75ob7PJvpmYtOh548b6DbDaj74Rt7_Cfvp8gycyYZ9rEPcmjaIl1TAvslecyfoCkYZKGtiaHhs_98Oz_T29WC8FlbvdoW1DUOSHmkU?purpose=inline">Private Tour: Bali Full-Day Silver Making Workshop 2026 - Seminyak - BOOK NOW</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/M8JN-PAFSZYWbZ7Uv1sHnfASS9fLIX7efXoAp_suxINEiYGzpBAbPb5zF2Zc2ftwmlv15C9hGNSZt9j0OyJ7dBs8G6yAYqvypzKgpO6q4wV8qnmd8HBlR_n9YqIfURklzcBJdkVo-8Y-xmlrhZESLCTop93XoEISnpe_UQYmB7Q?purpose=inline">Hand-Carved Acacia Wood Wall Mask of Barong from Bali 'Watchful Barong' | Handmade: A Global Artisan Marketplace</a></p>
+<p>7</p>
+<p>這次特別選購：</p>
+<ol>
+<li><strong>Batik 蠟染布</strong>：峇里島與印尼傳統紡織文化的代表。</li>
+<li><strong>Celuk 銀飾</strong>：峇里島銀器工藝聞名的村落產品。</li>
+<li><strong>Mas 木雕</strong>：以傳統人物、神話及動物造型為特色。</li>
+<li><strong>峇里島咖啡豆</strong>：尤其金塔馬尼產區的咖啡。</li>
+<li><strong>香料與調味品</strong>：香茅、薑黃、肉桂及特色辣醬。</li>
+<li><strong>手工編織品</strong>：籃子、桌巾及裝飾品。</li>
+</ol>
+<p>採買時我們特別注意商品品質、包裝及能否攜帶入境台灣。</p>
+<h4><strong>最後一頓午餐</strong></h4>
+<p>我們選擇一家有海景的餐廳，點了印尼炒飯、烤魚及新鮮果汁。</p>
+<p>午餐後回飯店整理行李，搭乘私人接送前往峇里島機場。</p>
+<p>離開峇里島時，回想這十天，最深刻的不是某一間豪華飯店，而是島上生活與自然之間的關係。</p>
+<p>每天早晨看到居民在門口擺放祭品，看到稻田旁的水道，看到寺廟與村落緊密相連，讓我們對峇里島有了比一般海島旅遊更深入的認識。</p>
+<p>當日兩人預算：NT$12,000（不含返程機票與住宿）</p>
+<h4><strong>四、峇里島十日旅遊地圖</strong></h4>
+<p>以下將我們實際行程的主要景點集中在地圖中，方便理解島上南部、中部及東部的地理位置，以及前往努沙佩尼達的船程方向。</p>
+<p>canvas</p>
+<p>4.6</p>
+<p>4.2</p>
+<p>5.0</p>
+<p>4.6</p>
+<p>4.3</p>
+<p>4.2</p>
+<p>4.3</p>
+<p>4.4</p>
+<p>4.4</p>
+<p>4.7</p>
+<p>4.5</p>
+<p>4.1</p>
+<p>4.5</p>
+<p>4.6</p>
+<p>4.7</p>
+<p>4.1</p>
+<p>3.2</p>
+<p>4.6</p>
+<p>4.6</p>
+<p>4.1</p>
+<p>4.7</p>
+<p>Use two fingers to move the map</p>
+<p>Use ctrl + scroll to zoom the map</p>
+<p>努沙杜瓦 Nusa Dua4.6•ParkOpen</p>
+<p>海神廟 Tanah Lot4.2•Hindu templeOpen</p>
+<p>塔曼阿雲寺5.0•Hindu templeOpen</p>
+<p>烏魯瓦圖神廟4.6•Hindu templeOpen</p>
+<p>金巴蘭海灘4.3•Tourist attractionOpen</p>
+<p>烏布皇宮4.2•Hotel</p>
+<p>坎普漢山脊步道4.3•Hiking areaOpen</p>
+<p>德格拉朗梯田4.4•Scenic spotOpen</p>
+<p>聖泉寺4.4•PuraOpen</p>
+<p>貢農卡威4.7•Hindu templeOpen</p>
+<p>巴杜爾火山4.5•Volcano</p>
+<p>巴杜爾湖4.1•AttractionOpen</p>
+<p>蒂爾塔岡加水上花園4.5•Tourist attractionOpen</p>
+<p>倫普揚寺4.6•Hindu temple</p>
+<p>西德門山谷4.7•Hiking areaOpen</p>
+<p>阿梅德海岸4.1•Tourist attraction</p>
+<p>沙努爾海灘3.2•Boat rampOpen</p>
+<p>佩尼達島精靈沙灘4.6•Tourist attraction</p>
+<p>Broken Beach4.6•Tourist attraction</p>
+<p>Angel's Billabong4.1•Tourist attraction</p>
+<p>Diamond Beach4.7•Tourist attractionOpen</p>
+<h4><strong>五、峇里島十天值得品嚐的特色料理</strong></h4>
+<p>這次旅行，我們特別把飲食當作認識峇里島文化的一部分。</p>
+<p>峇里島料理與印尼其他地區有相似之處，但峇里印度教的飲食習慣、祭祀文化及香料使用方式，使它具有獨特的地方特色。</p>
+<p><a href="https://images.openai.com/static-rsc-4/aV4c3tInrhqUUNH6MEUj2PGtZl1oNWXXJ34HQ8H3kDy6MsVvdi8paHwpU0EWqsmPey7YZfYdAMbQI2rvBK3GIJ8VsuQ5KreSJed5-SxWRH7dQ0V7TdQYdiF_GMiQ9eqiDz1jmyQgd-jQtJktMR2Ra97jX6Uz07WwC8xFT-_-gI8?purpose=inline">The Ultimate Bali Food Guide | Celebrity Cruises</a></p>
+<p><strong>Babi Guling</strong></p>
+<p>峇里島烤乳豬，外皮酥脆、香料濃郁。</p>
+<p><a href="https://images.openai.com/static-rsc-4/BSCqDzIcjSRp9gARm6koZ6uUmzd1mqaOdW0m8O3eOGhsws0pkeSwrgQYsnSm94VUgvUoE6Kf7RqYNe50DTYPksLmL7VSm4GfDJr2XhsU6XNNMeGhE1L0kfpr-ewF7EqGa1Z5qgNqSb7_MuFvOgc2rUD-VoQW5YVGycSAUB0VcHU?purpose=inline">Bali Travel Guide: Weather, Time &amp; Tips</a></p>
+<p><strong>Bebek Betutu</strong></p>
+<p>香料慢燉鴨肉，適合搭配米飯。</p>
+<p><a href="https://images.openai.com/static-rsc-4/MGagfjYd_3IC8O0qBcC-FPU_02C3AF0AOzoCwRqeMBgkXXfgbj1mcruOF2ZlgzTVA1wQv3Xc25y5wMXOuAjZKFjdWM9WA1MbcwqpUCBecT8kBRqryuMwXV0Z8z_hGF_W0qzWPg3CH3Y8GDGvNqYNLoCuhOgHeMBdLrfJptl1gvY?purpose=inline">Lezzetli Tarifler: Sate Lilit Tarifi | Lezzet</a></p>
+<p><strong>Sate Lilit</strong></p>
+<p>魚肉香料沙嗲，具有香茅氣息。</p>
+<p><a href="https://images.openai.com/static-rsc-4/bpr7flobTbuW8xFq8Jmw0lSV4D5q200KEHWIhR3XDB2yEjb1L6bRKlBErrhbyvJpK5wrhJF3PHMoIHtMDCwhdv3oZFMnJtGfMXsiKum8IE4_r04BkaoJQnoNxzPs5k6UMaqHZVhCKc4PBHz1gXGTDVhW2fu8BH68LTq6GtyExS8?purpose=inline">Khám phá nền ẩm thực Bali đặc sắc trong chuyến Du lịch Bali</a></p>
+<p><strong>Nasi Campur</strong></p>
+<p>多種配菜組合的印尼混合飯。</p>
+<p><a href="https://images.openai.com/static-rsc-4/oxilwltkaJiX0pM7Zc7ipvYsfnABvQu_82iI-qmYdCFib7DuxlsuyPiNoUL5nCha8rT6j7oFhXrd8xK0KPOqtYOPzaIxXq40t-DUEYz4F8a7zpIc5imEmAWiR82WWoQf4qLdbSzXjr293i2IrvgZD4c7agD6AiYl5YYataDS_3k?purpose=inline">Balinese Lawar Recipe | ItsOnly.Recipes</a></p>
+<p><strong>Lawar</strong></p>
+<p>蔬菜、椰子及香料混合的傳統料理。</p>
+<p><a href="https://images.openai.com/static-rsc-4/8Df_5uP8va_GgRD3dXOXqlIjaVPk8Jn707QR0mjFAyLePKi1Pr-5Kg1WiSUfW94GEdnKaFiyM1P0G3zeW0m-knrUy2LrShGdjJ58LW9Z0OKohSPgNrCjRMrtm-NyvJhqWgbzByvxL_xPyxXBPU5sb2RkzGiWVUHrtItPAcFUxuQ?purpose=inline">Rahasia Sambal Matah Segar Ala Rumahan, Wangi dan Bikin Ketagihan! | NNC Netralnews</a></p>
+<p><strong>Sambal Matah</strong></p>
+<p>生紅蔥頭、辣椒與香茅製作的辣醬。</p>
+<p><a href="https://images.openai.com/static-rsc-4/zDUNqJDoHuklrGL4pej3MUO4iPzfG2GuDKg_BpBun3jgOelcFRIryidKGHjBeVMGD_aGEbSeB_Jk-N9lg-UX3VdtIJKeFVLBUBSN2mm6agxn3bltk0otq00p6Zkaim3jSSakG6BixS1nQzt0wz1Ei3gkSR_mDN6BSuyXFA2w1lM?purpose=inline">Que Manger à Bali : 10 Spécialités Incontournables - Voyage Indonésie - Azimuth Adventure Travel</a></p>
+<p><strong>Nasi Goreng</strong></p>
+<p>印尼炒飯，通常搭配煎蛋及蝦餅。</p>
+<p><a href="https://images.openai.com/static-rsc-4/IjWUGfW_g0DMnzWC0eZ28hQfmp6zyhwBQZ204pYhHl3I_MGnfCOBpEiPDJsQEBFqJDwLd-I1OYGzVuwDzDTNbVt3MfTQ0_KdyQbvA3Ie10sKqY49iSN2YATBdtDS2-rK_K06jub3O4MYOfxe6LV2de3RJMpmebMTF_hNFbrp1BI?purpose=inline">Traditional Indonesian Snacks and Cakes called Jajan Pasar at InterContinental Bali Resort</a></p>
+<p><strong>Jaja Bali</strong></p>
+<p>峇里島傳統米糕與椰糖甜點。</p>
+<h4><strong>餐飲消費建議</strong></h4>
+<table>
+<thead>
+<tr>
+<th>餐飲類型</th>
+<th>每人約略預算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>傳統小吃與 Warung</td>
+<td>NT$100–300</td>
+</tr>
+<tr>
+<td>一般特色餐廳</td>
+<td>NT$300–700</td>
+</tr>
+<tr>
+<td>海景餐廳</td>
+<td>NT$700–1,500</td>
+</tr>
+<tr>
+<td>高級飯店餐廳</td>
+<td>NT$1,500–3,000</td>
+</tr>
+<tr>
+<td>高級品嚐套餐</td>
+<td>NT$2,500–5,000</td>
+</tr>
+</tbody>
+</table>
+<p>如果以兩人同行的方式，我會建議每天安排一餐傳統料理、一餐品質較好的餐廳，另外一餐則看當天行程彈性決定。</p>
+<p>這樣既可以體驗地方飲食，又不會每天都吃昂貴的觀光餐廳。</p>
+<h4><strong>六、峇里島值得購買的地方特色商品</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/QIpwJZQolwdGRDZUqQGflItpoRkzbA2w1Pf8w5eb9dIpF1N1t4k93fXPCi7nPqf5LSP720ztgQcPflLyAtjlBjC0zNuCU8S12tmwe2DeGnvxy7W6OZ_G9i1PB4lVifTkS9DcAAl8nvZyS-9Zl-q5Y5CerFiDUJdsljWSHLxs0vex4K6QTYpPWxLtBTlVfuGD?purpose=inline">colorful Balinese sarongs for sale in Ubud, Bali</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/_DigdoetbtyNmcR1J1vmiEe435gPrSKrTb-fy3sJ-0ipXBCYkX5knZj0AIBOjpwKeg9HAMujyrigVH34-H0BGxwhDWZ4f5ZRpDN9suk_swlYaROGi9MBqAVoQQvmvtPVio-pSxnuww1aW7LKSN7BoMnzItQRXjw_DLO_vOZAyCw?purpose=inline">Keunikan Kerajinan Perak Bali dalam Budaya Lokal</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/xj8Z5zfVnh_uCmNzGiVlpErgZJJsPGhT7UV6IVXAg5-uehAXjhiHdxS897a6PI81qeuiFii--EYRBPO3DXYbd_leggEmzhAbPD55hitDQx9KxSUp3ISWyQL_Cvcz1TF5ZFYimCe2JfIRJ9U9_byLTSSl_aMoC9apZEO3ufDy_bI?purpose=inline">Unique Craft of Ubud Village Tour with Celuk and Mas Village dalam Kuta | Pelago</a></p>
+<p>11</p>
+<p>峇里島的手工藝相當值得購買，尤其有些商品並不是單純的紀念品，而是與當地傳統村落的工藝文化有關。</p>
+<table>
+<thead>
+<tr>
+<th>採買地區</th>
+<th>商品</th>
+<th>建議兩人預算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>烏布</td>
+<td>木雕、畫作、編織品</td>
+<td>NT$15,000</td>
+</tr>
+<tr>
+<td>Celuk</td>
+<td>手工銀飾</td>
+<td>NT$15,000</td>
+</tr>
+<tr>
+<td>Mas</td>
+<td>傳統木雕</td>
+<td>NT$10,000</td>
+</tr>
+<tr>
+<td>西德門</td>
+<td>手工織品、布料</td>
+<td>NT$10,000</td>
+</tr>
+<tr>
+<td>金塔馬尼</td>
+<td>咖啡、可可</td>
+<td>NT$5,000</td>
+</tr>
+<tr>
+<td>當地市場</td>
+<td>香料、調味料、甜點</td>
+<td>NT$5,000</td>
+</tr>
+<tr>
+<td>精品店</td>
+<td>服飾、家居裝飾</td>
+<td>NT$20,000</td>
+</tr>
+<tr>
+<td><strong>合計</strong></td>
+<td></td>
+<td><strong>NT$80,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h4><strong>特別值得買的五種商品</strong></h4>
+<ol>
+<li><strong>峇里島銀飾</strong>：Celuk 一帶的銀器工藝值得參觀，可以購買純銀項鍊、戒指及耳環，購買時確認材質與純度。</li>
+<li><strong>傳統木雕</strong>：Mas 村的木雕工藝具有代表性，可以選擇尺寸適合居家擺設的作品。</li>
+<li><strong>峇里島蠟染布</strong>：可作為桌巾、裝飾布或服飾材料。</li>
+<li><strong>咖啡豆</strong>：金塔馬尼產區的阿拉比卡咖啡值得購買。</li>
+<li><strong>手工編織品</strong>：籐編包、收納籃及桌面裝飾品都很有地方特色。</li>
+</ol>
+<p>如果買大型木雕、陶器或易碎品，應事先詢問國際運送與包裝費用，不要只考慮商品價格。</p>
+<h4><strong>七、兩人十天旅行的完整經費結算</strong></h4>
+<p>這次和前面的紐約、秘魯之旅一樣，每人準備新台幣 100 萬元。</p>
+<p>不過峇里島的物價與紐約有很大差異，即使入住高級度假飯店、聘請私人司機及參加特殊活動，仍不一定需要花掉很多錢。</p>
+<p>以下採用中上經濟型住宿、直飛商務艙及較高品質旅遊服務的預算方式。</p>
+<h4><strong>1. 機票</strong></h4>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>每人預算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>桃園－峇里島來回商務艙</td>
+<td>NT$50,000</td>
+</tr>
+<tr>
+<td><strong>兩人合計</strong></td>
+<td><strong>NT$100,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>實際價格會因航空公司、購票時間、艙等及假期而不同。</p>
+<h4><strong>2. 九晚住宿</strong></h4>
+<p>兩人共用一間房</p>
+<table>
+<thead>
+<tr>
+<th>地點</th>
+<th>晚數</th>
+<th>兩人住宿費</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>努沙杜瓦</td>
+<td>3</td>
+<td>NT$54,000</td>
+</tr>
+<tr>
+<td>烏布</td>
+<td>3</td>
+<td>NT$75,000</td>
+</tr>
+<tr>
+<td>阿梅德</td>
+<td>1</td>
+<td>NT$7,000</td>
+</tr>
+<tr>
+<td>沙努爾</td>
+<td>2</td>
+<td>NT$24,000</td>
+</tr>
+<tr>
+<td><strong>合計</strong></td>
+<td><strong>9</strong></td>
+<td><strong>NT$160,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h4><strong>3. 當地餐飲、交通與活動</strong></h4>
+<p>以下將前面十天每天的活動費用加總，均為兩人合計，不含國際機票及住宿。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>主要活動</th>
+<th>兩人預算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第1天</td>
+<td>接機、晚餐</td>
+<td>NT$18,000</td>
+</tr>
+<tr>
+<td>第2天</td>
+<td>海神廟、塔曼阿雲寺</td>
+<td>NT$20,000</td>
+</tr>
+<tr>
+<td>第3天</td>
+<td>烏魯瓦圖、火舞、金巴蘭</td>
+<td>NT$24,000</td>
+</tr>
+<tr>
+<td>第4天</td>
+<td>烏布市區與藝術市場</td>
+<td>NT$25,000</td>
+</tr>
+<tr>
+<td>第5天</td>
+<td>梯田、聖泉寺、烹飪課</td>
+<td>NT$22,000</td>
+</tr>
+<tr>
+<td>第6天</td>
+<td>火山、咖啡園、SPA</td>
+<td>NT$25,000</td>
+</tr>
+<tr>
+<td>第7天</td>
+<td>東部皇宮、山谷、包車</td>
+<td>NT$30,000</td>
+</tr>
+<tr>
+<td>第8天</td>
+<td>阿梅德浮潛、跨區交通</td>
+<td>NT$24,000</td>
+</tr>
+<tr>
+<td>第9天</td>
+<td>佩尼達島快艇、包車、導覽</td>
+<td>NT$30,000</td>
+</tr>
+<tr>
+<td>第10天</td>
+<td>早餐、接送、最後午餐</td>
+<td>NT$12,000</td>
+</tr>
+<tr>
+<td><strong>合計</strong></td>
+<td></td>
+<td><strong>NT$230,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>這筆費用包括每日餐飲、包車、當地活動、門票、導覽及 SPA 等，不含住宿。</p>
+<h4><strong>4. 購物、保險及其他</strong></h4>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>兩人預算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>峇里島特色商品</td>
+<td>NT$80,000</td>
+</tr>
+<tr>
+<td>旅遊保險</td>
+<td>NT$10,000</td>
+</tr>
+<tr>
+<td>網路及通訊</td>
+<td>NT$3,000</td>
+</tr>
+<tr>
+<td>入境文件及旅遊稅等準備</td>
+<td>NT$5,000</td>
+</tr>
+<tr>
+<td>其他雜支及預備金</td>
+<td>NT$20,000</td>
+</tr>
+<tr>
+<td><strong>合計</strong></td>
+<td><strong>NT$118,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h4><strong>5. 最終總經費</strong></h4>
+<h4><strong>峇里島十天九夜雙人總預算</strong></h4>
+<h4><strong>NT$608,000</strong></h4>
+<p>依中上經濟型旅遊假設估算</p>
+<p>兩人旅行預算分配，單位為新台幣</p>
+<p>住宿</p>
+<p>保險與雜支</p>
+<p>機票</p>
+<p>購物</p>
+<p>餐飲交通活動</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>兩人金額</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>國際機票</td>
+<td>NT$100,000</td>
+</tr>
+<tr>
+<td>飯店</td>
+<td>NT$160,000</td>
+</tr>
+<tr>
+<td>餐飲、交通、活動</td>
+<td>NT$230,000</td>
+</tr>
+<tr>
+<td>購物</td>
+<td>NT$80,000</td>
+</tr>
+<tr>
+<td>保險、通訊及雜支</td>
+<td>NT$38,000</td>
+</tr>
+<tr>
+<td><strong>總計</strong></td>
+<td><strong>NT$608,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>每人實際預算</p>
+<h4><strong>NT$304,000</strong></h4>
+<p>每人原始準備金</p>
+<h4><strong>NT$1,000,000</strong></h4>
+<p><strong>每人預計剩餘 NT$696,000</strong></p>
+<p>兩人合計剩餘 NT$1,392,000，可留給其他旅程或升級特殊體驗。</p>
+<p>這份預算的特色是住宿及體驗品質都不低，但沒有刻意把錢花在不必要的奢侈消費上。</p>
+<p>如果希望進一步升級，我會考慮：</p>
+<ul>
+<li>在烏布增加兩晚私人泳池頂級別墅。</li>
+<li>安排一場專屬峇里島傳統舞蹈及音樂表演。</li>
+<li>預約私人遊艇出海。</li>
+<li>安排高品質水療及按摩。</li>
+<li>增加東部或北部兩天，入住更有特色的度假村。</li>
+</ul>
+<h4><strong>八、峇里島旅行實際上必須注意的事項</strong></h4>
+<h4><strong>1. 最適合的旅行季節</strong></h4>
+<p>峇里島屬於熱帶氣候，全年溫暖。</p>
+<p>大致可分成：</p>
+<table>
+<thead>
+<tr>
+<th>季節</th>
+<th>時間</th>
+<th>特點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>乾季</td>
+<td>約 4–10 月</td>
+<td>降雨相對較少，適合海灘及戶外活動</td>
+</tr>
+<tr>
+<td>雨季</td>
+<td>約 11–3 月</td>
+<td>降雨較多，濕度較高，可能影響海上活動</td>
+</tr>
+</tbody>
+</table>
+<p>如果以這份行程而言，我會優先選擇 5–9 月。</p>
+<p>但乾季也有旺季及住宿價格較高的問題，尤其暑假及國際假期。</p>
+<h4><strong>2. 入境及旅遊文件</strong></h4>
+<p>出發前應確認：</p>
+<ul>
+<li>護照效期符合印尼規定。</li>
+<li>台灣護照持有人適用的印尼簽證或電子落地簽安排。</li>
+<li>峇里島外國旅客觀光稅。</li>
+<li>印尼入境申報及健康相關規定。</li>
+<li>回程機票及住宿資料。</li>
+</ul>
+<p>可以透過印尼官方平台查詢：</p>
+<ul>
+<li><a href="https://evisa.imigrasi.go.id/?utm_source=chatgpt.com">印尼移民局電子簽證</a></li>
+<li><a href="https://lovebali.baliprov.go.id/?utm_source=chatgpt.com">峇里島觀光稅官方網站</a></li>
+<li><a href="https://www.indonesia.travel/?utm_source=chatgpt.com">印尼官方旅遊網站</a></li>
+</ul>
+<h4><strong>3. 宗教場所的禮儀</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/aPYuSzd81JfZw8IaaoLwGpTT9cVXXZRZTqJ1H8NCqb3GtpxlKBLj5HvtKH4LicW9tKkbnm3ZQgSdjvHivjCK_kYfmDnuRBCc0b7a6BZF2La_xlpJ0srBgkOuyubpFEwvz68mTHNmAcVCUvUT742T_f6yo0qv3vRFHiSLTui1Exk?purpose=inline">Where to Go in Bali: 19 Best Places to Visit (in 2026) - Breathing Travel</a></p>
+<p><a href="https://breathingtravel.com/where-to-go-in-bali/?utm_source=chatgpt.com">breathingtravel.com</a></p>
+<p>參觀寺廟時要注意：</p>
+<ul>
+<li>穿著遮住肩膀及膝蓋的服裝。</li>
+<li>遵守寺廟紗籠規定。</li>
+<li>女性生理期間是否能進入部分寺廟，應遵照當地規範。</li>
+<li>不要踩踏祭品。</li>
+<li>不要隨意碰觸宗教器物。</li>
+<li>拍攝儀式前先取得同意。</li>
+<li>不要為了拍照進入禁止參觀的區域。</li>
+</ul>
+<h4><strong>4. 交通與安全</strong></h4>
+<ul>
+<li>峇里島交通尖峰時段容易塞車。</li>
+<li>佩尼達島部分道路狹窄、顛簸。</li>
+<li>海邊不要在浪況不佳時下水。</li>
+<li>浮潛與潛水應選擇可靠業者。</li>
+<li>兌換貨幣應選擇合法店家。</li>
+<li>飲用瓶裝水，注意冰塊及生食衛生。</li>
+<li>做 SPA 時先確認價格、時間及服務內容。</li>
+</ul>
+<h4><strong>5. 出發前建議準備</strong></h4>
+<table>
+<thead>
+<tr>
+<th>用品</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>防曬乳</td>
+<td>島上陽光強烈</td>
+</tr>
+<tr>
+<td>防蚊液</td>
+<td>森林與戶外活動</td>
+</tr>
+<tr>
+<td>輕便雨具</td>
+<td>雨季及山區</td>
+</tr>
+<tr>
+<td>涼鞋與健走鞋</td>
+<td>海灘、梯田、寺廟</td>
+</tr>
+<tr>
+<td>泳衣</td>
+<td>飯店及海上活動</td>
+</tr>
+<tr>
+<td>薄長袖</td>
+<td>寺廟及冷氣場所</td>
+</tr>
+<tr>
+<td>防水袋</td>
+<td>快艇、浮潛</td>
+</tr>
+<tr>
+<td>個人常備藥品</td>
+<td>腸胃及一般身體不適</td>
+</tr>
+<tr>
+<td>行動電源</td>
+<td>長時間拍照及導航</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>九、這趟峇里島之旅的兩人心得</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/fn8-fFs4tfieGC74L3j_3iSf-X6LS8S4pKb8YXOiAkNb65E_wXrYrGoiw2vaDoE4fSojnrw_Yxrq1iCpeRMrRNQ20WGUpM3pGTqa0T6032nR-Kdo7H4-kEKK4Ryw8_KumCdTIG6pFYTeU4FaB13wCm56WDKgITEdG5RY_MftrKc?purpose=inline">Epic Bali adventure from Ubud to Sanur with exciting excursions | Secret Escapes</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/4bj_1spyc4kIR_QkRFjwbLM7wusioLnWypqKPP0DL88RXvEtYdJ9_YfZ5IKCE-50cY7H_nagSpVJIJX_TZ0V13Q4NtoxNMeA67y4snI2filssRIxum2OGcr0XofBOgDnA5NsKWZ1gZc5QmStHj7lMH7bG7Ysf6ggH-30uPvo1r4?purpose=inline">Bali Kecak Fire Dance Show Tickets with Hotel Transfer - KKday</a></p>
+<p><a href="https://images.openai.com/static-rsc-4/aoaIZ7TxdRiHAZS00w11XgLDV1vA2yh_zQBOLCYZyKWcOcmzojc56P44cujta75_tsXZsxoKEbNLv0diKgMLcFKkcVSMgo6Yi7JZQx9O2t2EBM7p38e3SEFl4sAwu4FVKgNP-qrlKmpF0wKg-E5Vd1j7IcxKRB3UssGjiTSuhzA?purpose=inline">Ferry to Nusa Penida 2025: Schedules &amp; Tickets | Ferryhopper</a></p>
+<p>8</p>
+<p>十天結束後，我們兩個人對峇里島有了與出發前完全不同的認識。</p>
+<p>原本以為峇里島只是一座適合度假的海島，到了當地才發現，這裡其實擁有非常深厚的歷史文化。</p>
+<p>南部的海岸讓我們體驗到現代化度假生活。</p>
+<p>烏魯瓦圖的海崖與 Kecak 火舞，讓我們認識峇里印度教與傳統藝術。</p>
+<p>烏布的梯田與聖泉寺，則讓我們理解當地人如何將宗教信仰、農業與自然環境結合。</p>
+<p>東部的蒂爾塔岡加及西德門山谷，讓我們看到王室歷史與傳統農村生活。</p>
+<p>阿梅德的漁村和佩尼達島的壯麗海岸，則讓我們真正感受到印度洋的自然力量。</p>
+<p>這趟旅行還有一個很深刻的體會，就是峇里島的文化不是只存在於博物館或寺廟裡。</p>
+<p>每天早上居民放置祭品、農民共同維護水道、家庭在寺廟舉行儀式，這些都是持續發生的日常生活。</p>
+<p>這也是峇里島與一般海島度假地最大的不同。</p>
+<h4><strong>我們最喜歡的五個地方</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/49ws_r2ECmephGoxFbxPHI_5tyyCv5l6NK-BfyYFon6qpNKedh4prfgUVHKDCARqw-FUyBVguTihotO78eFKVShtsAF8AloFryJ1bxzyvAE_mfb9PcyQ4yKVs93NdNI2hYaBzhJXUlYLKeoVw61Uxo8jbj5a6xr9RY9aZF6frHU?purpose=inline">バリ島観光＆フード | Bali Sightseeing &amp; Food Touring - Kinabali</a></p>
+<p><strong>第一名：烏魯瓦圖神廟</strong></p>
+<p>印度洋海崖、神廟及 Kecak 火舞結合，是最具代表性的峇里島文化體驗。</p>
+<p><a href="https://images.openai.com/static-rsc-4/BJH7_oFaIVFOr3fWVLRMnKWMXjZNqOeCrfyrDKwFVB6ORdyqXcD0oQq0N4PVeTXGP6mU3jPtebxsq_hXMvfIhCwz_7xzMWLQEmbDF2WSv2qFLqVC5S9spQ5BFEncXHOWrFRdJqadA54urtzjv0rvenbW0pjIIkoptOWeS9FM2wo?purpose=inline">Where to stay in Bali: Best areas and neighbourhoods in 2026</a></p>
+<p><strong>第二名：烏布與德格拉朗梯田</strong></p>
+<p>能夠深入認識峇里島藝術、農業、宗教及自然環境。</p>
+<p><a href="https://images.openai.com/static-rsc-4/8Lvr1I23TUQgBpfKh8LY-BVh10KUBUrkpEfblSSO9pqYGX45PhlpjkKXCpGAe8UEsWMEwLnOmZOFI05YGk4nHXxEAws2I_FK2sc1sG2tmUhI-Ck-qgsSQQJOL-HCghCe33LnthwBxDQsFrkSJf87JlpMr_nAG_o6cD7Ev03MQfA?purpose=inline">Program &amp; karta - Check Point Travel</a></p>
+<p><strong>第三名：努沙佩尼達</strong></p>
+<p>島嶼海岸地形非常壯觀，是自然景觀攝影的絕佳地點。</p>
+<p><a href="https://images.openai.com/static-rsc-4/ilhlKkJL0z1ZgaeDK2QaL3HCDY4YKQBQCyk25CzVn4lbkr7sijJJU-yZ-GPoHOV0zTitMDxWM17GCVuPAZvjBDOwpEJ4eaLLanCr_wlT74WEjjQGb8BIyCWV-Bv33kAsyvoYnw4M-2kedtJ2Uq-gF4qK-kmlEoPOn0x_WFK_qDc?purpose=inline">Tirta Gangga: Taman Air Kerajaan yang Memukau di Bali Timur</a></p>
+<p><strong>第四名：蒂爾塔岡加</strong></p>
+<p>皇家水上花園與傳統建築融合，具有獨特的歷史氣氛。</p>
+<p><a href="https://images.openai.com/static-rsc-4/pymphgWRY8esI8magL8dY9Tm6jjOxuGcDErC2VDaZq8oc6k2SI-8Pm_Ra7KvsFamaXqrPkXJQPCBZZZGck-RtRic5bi-ZbipAgbFvNkSC5xviE63R605J2hsMi7TMk2Br_jrWJub_8cC0-BhFNFeiwZ6yHV-GT5tzYE-Vv4kcWU?purpose=inline">The Loop: Bali — 5-7 Day Island Circuit | IslandDrive | IslandDrive</a></p>
+<p><strong>第五名：阿梅德</strong></p>
+<p>遠離熱鬧觀光區，最能感受海岸漁村及火山景觀。</p>
+<h4><strong>最後的旅行感想</strong></h4>
+<p>如果說紐約代表人類如何建立高度發展的現代都市，秘魯代表古代文明如何克服山區環境的限制，那麼峇里島則讓我們看到另一種文明價值：</p>
+<p><strong>人類不一定要不斷改造自然，才能創造美好的生活；也可以透過文化、信仰、社會合作及自然環境之間的平衡，形成一種獨特的生活方式。</strong></p>
+<p>這是峇里島十天帶給我們最深刻的印象。</p>
+<p>我們離開時，帶回的不只是咖啡、銀飾、木雕與織品，還有對這座島嶼生活哲學的重新認識。</p>
+<h4><strong>十、相關旅行資料與延伸閱讀</strong></h4>
+<ul>
+<li>
+<p><a href="https://www.indonesia.travel/?utm_source=chatgpt.com">印尼官方旅遊網站</a>：峇里島地理、文化及觀光景點。</p>
+<p><a href="https://www.google.com/s2/favicons?domain=https://www.indonesia.travel&amp;sz=32">image</a></p>
+<p>Visit Indonesia+1</p>
+</li>
+<li>
+<p><a href="https://whc.unesco.org/en/list/1194/?utm_source=chatgpt.com">UNESCO：峇里島 Subak 文化景觀</a>：灌溉制度、水神廟與三和諧哲學。</p>
+<p><a href="https://www.google.com/s2/favicons?domain=https://whc.unesco.org&amp;sz=32">image</a></p>
+<p>UNESCO World Heritage Centre</p>
+</li>
+<li>
+<p><a href="https://visitbali.com/best-destinations?utm_source=chatgpt.com">峇里島旅遊景點資料</a>：島上各地區及外島景點。</p>
+<p><a href="https://www.google.com/s2/favicons?domain=https://visitbali.com&amp;sz=32">image</a></p>
+<p>Visit Bali</p>
+</li>
+</ul>
+<p><strong>我的建議是：</strong> 這趟十天九夜已經涵蓋峇里島主要的文化、海岸、山林與外島景觀。若下次再來，不必重複走相同路線，可以把重點放在北部羅威那（Lovina）、穆杜克（Munduk）、西部國家公園，以及更深入的傳統村落與海洋生態體驗。</p>
+<p>這樣才能真正逐步認識峇里島，而不是每次都只停留在飯店與熱門拍照景點。</p>
 <h1>斯里蘭卡</h1>
-
-
 
 <h4><strong>斯里蘭卡10天9夜雙人自助旅行：從台灣出發，走進印度洋上的千年古國</strong></h4>
 <p>旅行形式：兩人同行｜台灣桃園出發｜10天9夜｜文化古蹟、自然風景、茶園鐵道、野生動物、海岸古城</p>
@@ -2899,6 +3980,9 @@
 
 
 
+
+
+
 <h4>一、日本六個適合悠閒步行的旅遊目的地</h4>
 <p>1. 福岡（Fukuoka）</p>
 <p>最推薦</p>
@@ -3624,6 +4708,9 @@
 </ol>
 <p>還有特別建議的方向： 如果五天四夜的旅行重點真的是「悠閒步行」，不要每天安排太多景點。每天有一個主要景點、一個公園或自然區域、一段特色街道，再加上一頓值得期待的晚餐，通常會比趕景點更有旅行的樂趣。</p>
 <h1>京都</h1>
+
+
+
 
 
 
